@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PersonnelInformation xmlns="http://www.mesa.org/xml/B2MML" xmlns:Extended="http://www.mesa.org/xml/B2MML-AllExtensions">
+  <ID>PIZZA-SHOP-PERSONNEL</ID>
+  <Description>Staff and their qualifications</Description>
+  <Person>
+    <ID>MARIA-ROSSI</ID>
+    <Description>Shift manager, also works the line</Description>
+    <PersonName>Maria Rossi</PersonName>
+    <OperationalLocation><Location>KITCHEN</Location><LocationType>Operational Location</LocationType></OperationalLocation>
+    <PersonProperty>
+      <ID>FOOD-HANDLER-CERT-EXPIRES</ID>
+      <Value><ValueString>2027-06-30</ValueString><DataType>date</DataType></Value>
+      <PersonnelClassPropertyID>FOOD-HANDLER-CERT-EXPIRES</PersonnelClassPropertyID>
+    </PersonProperty>
+    <PersonnelClassID>SHIFT-MANAGER</PersonnelClassID>
+    <PersonnelClassID>PIZZA-MAKER</PersonnelClassID>
+    <PersonnelClassID>OVEN-OPERATOR</PersonnelClassID>
+    <Extended:Status>active</Extended:Status>
+  </Person>
+  <Person>
+    <ID>TONY-BELL</ID>
+    <Description>Makes dough and runs the ovens</Description>
+    <PersonName>Tony Bell</PersonName>
+    <OperationalLocation><Location>KITCHEN</Location><LocationType>Operational Location</LocationType></OperationalLocation>
+    <PersonProperty>
+      <ID>FOOD-HANDLER-CERT-EXPIRES</ID>
+      <Value><ValueString>2027-01-15</ValueString><DataType>date</DataType></Value>
+      <PersonnelClassPropertyID>FOOD-HANDLER-CERT-EXPIRES</PersonnelClassPropertyID>
+    </PersonProperty>
+    <PersonnelClassID>PIZZA-MAKER</PersonnelClassID>
+    <PersonnelClassID>OVEN-OPERATOR</PersonnelClassID>
+    <Extended:Status>active</Extended:Status>
+  </Person>
+  <Person>
+    <ID>PRIYA-NAIR</ID>
+    <Description>Pizza maker, not yet signed off on the ovens</Description>
+    <PersonName>Priya Nair</PersonName>
+    <OperationalLocation><Location>KITCHEN</Location><LocationType>Operational Location</LocationType></OperationalLocation>
+    <PersonProperty>
+      <ID>FOOD-HANDLER-CERT-EXPIRES</ID>
+      <Value><ValueString>2028-03-01</ValueString><DataType>date</DataType></Value>
+      <PersonnelClassPropertyID>FOOD-HANDLER-CERT-EXPIRES</PersonnelClassPropertyID>
+    </PersonProperty>
+    <PersonnelClassID>PIZZA-MAKER</PersonnelClassID>
+    <Extended:Status>active</Extended:Status>
+  </Person>
+  <Person>
+    <ID>SAM-OKAFOR</ID>
+    <Description>Delivery driver</Description>
+    <PersonName>Sam Okafor</PersonName>
+    <PersonnelClassID>DELIVERY-DRIVER</PersonnelClassID>
+    <Extended:Status>on leave</Extended:Status>
+  </Person>
+  <PersonnelClass>
+    <ID>PIZZA-MAKER</ID>
+    <Description>Qualified to prepare pizzas</Description>
+    <PersonnelClassProperty>
+      <ID>FOOD-HANDLER-CERT-EXPIRES</ID>
+      <Description>Date the food handler certificate expires</Description>
+      <PropertyType>InstanceType</PropertyType>
+    </PersonnelClassProperty>
+    <TestSpecificationID>FOOD-HANDLER-CERT</TestSpecificationID>
+  </PersonnelClass>
+  <PersonnelClass>
+    <ID>OVEN-OPERATOR</ID>
+    <Description>Signed off to load and unload the deck ovens</Description>
+  </PersonnelClass>
+  <PersonnelClass>
+    <ID>SHIFT-MANAGER</ID>
+    <Description>Runs a shift and receives deliveries</Description>
+  </PersonnelClass>
+  <PersonnelClass>
+    <ID>DELIVERY-DRIVER</ID>
+    <Description>Delivers orders</Description>
+  </PersonnelClass>
+</PersonnelInformation>

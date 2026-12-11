@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.pytest_cache/
+node_modules/
+frontend/dist/
+# IEC committee drafts of the standard: copyrighted, keep out of the repository
+65E-62264-*.docx
+MODELS.html
+ACTIONS.html

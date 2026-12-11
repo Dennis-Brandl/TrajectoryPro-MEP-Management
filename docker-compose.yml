@@ -1,0 +1,46 @@
+##############################################################################
+# TrajectoryPro Mission 95: ISA-95 database, management app and REST API.
+#
+#   cp .env.example .env      # set MISSION95_DB_PASSWORD
+#   docker compose up --build -d
+#   open http://localhost:3010 and create the first administrator
+#
+# Data lives in the `pgdata` volume. `docker compose down -v` deletes it.
+##############################################################################
+
+name: trajectorypro-mission-95
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: mission95
+      POSTGRES_USER: mission95
+      POSTGRES_PASSWORD: ${MISSION95_DB_PASSWORD:?Set MISSION95_DB_PASSWORD in .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:${MISSION95_DB_PORT:-54329}:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mission95 -d mission95"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  app:
+    build: .
+    environment:
+      MISSION95_DATABASE_URL: postgresql://mission95:${MISSION95_DB_PASSWORD}@postgres:5432/mission95
+      MISSION95_HOST: 0.0.0.0
+      MISSION95_PORT: "3010"
+      MISSION95_COOKIE_SECURE: ${MISSION95_COOKIE_SECURE:-false}
+    ports:
+      - "${MISSION95_BIND:-127.0.0.1}:${MISSION95_PORT:-3010}:3010"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  pgdata:

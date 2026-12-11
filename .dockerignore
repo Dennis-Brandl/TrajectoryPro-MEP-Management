@@ -1,0 +1,9 @@
+**/node_modules
+**/__pycache__
+**/.venv
+frontend/dist
+TrajectoryPro-ActionLibraries
+*.pdf
+*.docx
+.env
+.git

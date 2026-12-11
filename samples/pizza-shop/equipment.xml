@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EquipmentInformation xmlns="http://www.mesa.org/xml/B2MML" xmlns:Extended="http://www.mesa.org/xml/B2MML-AllExtensions">
+  <ID>PIZZA-SHOP-EQUIPMENT</ID>
+  <Description>Kitchen equipment by the role it plays</Description>
+  <Equipment>
+    <ID>OVEN-1</ID>
+    <Description>Deck oven, left</Description>
+    <EquipmentLevel>WorkUnit</EquipmentLevel>
+    <PhysicalAssetID>ASSET-OVEN-A</PhysicalAssetID>
+    <OperationalLocation><Location>KITCHEN</Location><LocationType>Operational Location</LocationType></OperationalLocation>
+    <EquipmentProperty>
+      <ID>MAX-TEMPERATURE</ID>
+      <Value><ValueString>350</ValueString><DataType>integer</DataType><UnitOfMeasure>°C</UnitOfMeasure></Value>
+      <EquipmentClassPropertyID>MAX-TEMPERATURE</EquipmentClassPropertyID>
+    </EquipmentProperty>
+    <EquipmentChild>
+      <ID>OVEN-1-RACK-1</ID>
+      <Description>Oven 1, top rack</Description>
+      <EquipmentClassID>OVEN-RACK</EquipmentClassID>
+      <Extended:Status>available</Extended:Status>
+    </EquipmentChild>
+    <EquipmentChild>
+      <ID>OVEN-1-RACK-2</ID>
+      <Description>Oven 1, middle rack</Description>
+      <EquipmentClassID>OVEN-RACK</EquipmentClassID>
+      <Extended:Status>available</Extended:Status>
+    </EquipmentChild>
+    <EquipmentChild>
+      <ID>OVEN-1-RACK-3</ID>
+      <Description>Oven 1, bottom rack</Description>
+      <EquipmentClassID>OVEN-RACK</EquipmentClassID>
+      <Extended:Status>available</Extended:Status>
+    </EquipmentChild>
+    <EquipmentClassID>OVEN</EquipmentClassID>
+    <Extended:Status>in use</Extended:Status>
+  </Equipment>
+  <Equipment>
+    <ID>OVEN-2</ID>
+    <Description>Deck oven, right</Description>
+    <EquipmentLevel>WorkUnit</EquipmentLevel>
+    <PhysicalAssetID>ASSET-OVEN-B</PhysicalAssetID>
+    <OperationalLocation><Location>KITCHEN</Location><LocationType>Operational Location</LocationType></OperationalLocation>
+    <EquipmentChild>
+      <ID>OVEN-2-RACK-1</ID>
+      <Description>Oven 2, top rack</Description>
+      <EquipmentClassID>OVEN-RACK</EquipmentClassID>
+      <Extended:Status>under maintenance</Extended:Status>
+    </EquipmentChild>
+    <EquipmentChild>
+      <ID>OVEN-2-RACK-2</ID>
+      <Description>Oven 2, bottom rack</Description>
+      <EquipmentClassID>OVEN-RACK</EquipmentClassID>
+      <Extended:Status>under maintenance</Extended:Status>
+    </EquipmentChild>
+    <EquipmentClassID>OVEN</EquipmentClassID>
+    <Extended:Status>under maintenance</Extended:Status>
+  </Equipment>
+  <Equipment>
+    <ID>MIXER-1</ID>
+    <Description>Spiral dough mixer</Description>
+    <EquipmentLevel>WorkUnit</EquipmentLevel>
+    <PhysicalAssetID>ASSET-MIXER-A</PhysicalAssetID>
+    <OperationalLocation><Location>KITCHEN</Location><LocationType>Operational Location</LocationType></OperationalLocation>
+    <EquipmentClassID>DOUGH-MIXER</EquipmentClassID>
+    <Extended:Status>available</Extended:Status>
+  </Equipment>
+  <Equipment>
+    <ID>PREP-TABLE-1</ID>
+    <Description>Refrigerated prep table with topping wells</Description>
+    <EquipmentLevel>WorkUnit</EquipmentLevel>
+    <OperationalLocation><Location>KITCHEN</Location><LocationType>Operational Location</LocationType></OperationalLocation>
+    <EquipmentClassID>PREP-TABLE</EquipmentClassID>
+    <Extended:Status>in use</Extended:Status>
+  </Equipment>
+  <Equipment>
+    <ID>COOLER-1</ID>
+    <Description>Walk-in cooler</Description>
+    <EquipmentLevel>StorageUnit</EquipmentLevel>
+    <OperationalLocation><Location>WALK-IN-COOLER</Location><LocationType>Operational Location</LocationType></OperationalLocation>
+    <EquipmentProperty>
+      <ID>SETPOINT</ID>
+      <Value><ValueString>3</ValueString><DataType>double</DataType><UnitOfMeasure>°C</UnitOfMeasure></Value>
+    </EquipmentProperty>
+    <EquipmentClassID>COLD-STORAGE</EquipmentClassID>
+    <TestSpecificationID>COOLER-TEMP-CHECK</TestSpecificationID>
+    <Extended:Status>available</Extended:Status>
+  </Equipment>
+  <EquipmentClass>
+    <ID>OVEN</ID>
+    <Description>Bakes pizzas</Description>
+    <EquipmentLevel>WorkUnit</EquipmentLevel>
+    <EquipmentClassProperty>
+      <ID>MAX-TEMPERATURE</ID>
+      <Description>Highest temperature the oven can hold</Description>
+      <PropertyType>InstanceType</PropertyType>
+    </EquipmentClassProperty>
+  </EquipmentClass>
+  <EquipmentClass>
+    <ID>OVEN-RACK</ID>
+    <Description>One baking position inside an oven</Description>
+  </EquipmentClass>
+  <EquipmentClass>
+    <ID>DOUGH-MIXER</ID>
+    <Description>Mixes dough</Description>
+    <EquipmentLevel>WorkUnit</EquipmentLevel>
+  </EquipmentClass>
+  <EquipmentClass>
+    <ID>PREP-TABLE</ID>
+    <Description>Where pizzas are stretched and topped</Description>
+    <EquipmentLevel>WorkUnit</EquipmentLevel>
+  </EquipmentClass>
+  <EquipmentClass>
+    <ID>COLD-STORAGE</ID>
+    <Description>Keeps ingredients at or below 5 °C</Description>
+    <EquipmentLevel>StorageUnit</EquipmentLevel>
+  </EquipmentClass>
+</EquipmentInformation>

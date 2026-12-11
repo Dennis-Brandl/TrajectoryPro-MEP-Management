@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WorkSchedule xmlns="http://www.mesa.org/xml/B2MML">
+  <ID>SHOP-2026-12-04</ID>
+  <Description>Dough preparation on 3 December and the customer orders of 4 December</Description>
+  <PublishedDate>2026-12-03T14:00:00Z</PublishedDate>
+  <StartTime>2026-12-03T15:00:00Z</StartTime>
+  <EndTime>2026-12-04T22:00:00Z</EndTime>
+  <WorkType>Production</WorkType>
+  <ScheduleState>Closed</ScheduleState>
+  <WorkRequest>
+    <ID>DOUGH-PREP-20261203</ID>
+    <Description>Dough for the next day</Description>
+    <WorkType>Production</WorkType>
+    <StartTime>2026-12-03T15:00:00Z</StartTime>
+    <EndTime>2026-12-03T16:00:00Z</EndTime>
+    <RequestState>Closed</RequestState>
+    <JobOrder>
+      <ID>MIX-DOUGH-20261203</ID>
+      <Description>Mix and ball 40 dough balls</Description>
+      <StartTime>2026-12-03T15:00:00Z</StartTime>
+      <EndTime>2026-12-03T16:00:00Z</EndTime>
+      <WorkType>Production</WorkType>
+      <Command>Start</Command>
+      <DispatchStatus>Completed</DispatchStatus>
+      <PersonnelRequirement>
+        <ID>MAKER</ID>
+        <PersonnelClassID>PIZZA-MAKER</PersonnelClassID>
+        <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+      </PersonnelRequirement>
+      <EquipmentRequirement>
+        <ID>MIXER</ID>
+        <EquipmentID>MIXER-1</EquipmentID>
+      </EquipmentRequirement>
+      <MaterialRequirement>
+        <ID>DOUGH</ID>
+        <MaterialDefinitionID>DOUGH-BALL-12IN</MaterialDefinitionID>
+        <MaterialUse>Material Produced</MaterialUse>
+        <Quantity><QuantityString>40</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+      </MaterialRequirement>
+    </JobOrder>
+  </WorkRequest>
+  <WorkRequest>
+    <ID>ORDER-1042</ID>
+    <Description>Customer order 1042</Description>
+    <WorkType>Production</WorkType>
+    <StartTime>2026-12-04T11:55:00Z</StartTime>
+    <EndTime>2026-12-04T12:20:00Z</EndTime>
+    <RequestState>Closed</RequestState>
+    <JobOrder>
+      <ID>ORDER-1042-PIZZA-1</ID>
+      <Description>Margherita, 12 inch</Description>
+      <StartTime>2026-12-04T11:58:00Z</StartTime>
+      <EndTime>2026-12-04T12:15:00Z</EndTime>
+      <WorkType>Production</WorkType>
+      <Command>Start</Command>
+      <DispatchStatus>Completed</DispatchStatus>
+      <JobOrderParameter>
+        <ID>BAKE-TEMPERATURE</ID>
+        <Value><ValueString>290</ValueString><DataType>integer</DataType><UnitOfMeasure>°C</UnitOfMeasure></Value>
+      </JobOrderParameter>
+      <PersonnelRequirement>
+        <ID>MAKER</ID>
+        <PersonnelClassID>PIZZA-MAKER</PersonnelClassID>
+        <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+      </PersonnelRequirement>
+      <EquipmentRequirement>
+        <ID>RACK</ID>
+        <EquipmentClassID>OVEN-RACK</EquipmentClassID>
+        <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+      </EquipmentRequirement>
+      <MaterialRequirement>
+        <ID>PIZZA</ID>
+        <MaterialDefinitionID>PIZZA-MARGHERITA-12IN</MaterialDefinitionID>
+        <MaterialUse>Material Produced</MaterialUse>
+        <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+      </MaterialRequirement>
+    </JobOrder>
+    <JobOrder>
+      <ID>ORDER-1042-PIZZA-2</ID>
+      <Description>Pepperoni, 12 inch</Description>
+      <StartTime>2026-12-04T11:59:00Z</StartTime>
+      <EndTime>2026-12-04T12:16:00Z</EndTime>
+      <WorkType>Production</WorkType>
+      <Command>Start</Command>
+      <DispatchStatus>Completed</DispatchStatus>
+      <JobOrderParameter>
+        <ID>BAKE-TEMPERATURE</ID>
+        <Value><ValueString>290</ValueString><DataType>integer</DataType><UnitOfMeasure>°C</UnitOfMeasure></Value>
+      </JobOrderParameter>
+      <PersonnelRequirement>
+        <ID>MAKER</ID>
+        <PersonnelClassID>PIZZA-MAKER</PersonnelClassID>
+        <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+      </PersonnelRequirement>
+      <EquipmentRequirement>
+        <ID>RACK</ID>
+        <EquipmentClassID>OVEN-RACK</EquipmentClassID>
+        <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+      </EquipmentRequirement>
+      <MaterialRequirement>
+        <ID>PIZZA</ID>
+        <MaterialDefinitionID>PIZZA-PEPPERONI-12IN</MaterialDefinitionID>
+        <MaterialUse>Material Produced</MaterialUse>
+        <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+      </MaterialRequirement>
+    </JobOrder>
+  </WorkRequest>
+  <WorkRequest>
+    <ID>ORDER-1043</ID>
+    <Description>Customer order 1043</Description>
+    <WorkType>Production</WorkType>
+    <StartTime>2026-12-04T12:20:00Z</StartTime>
+    <EndTime>2026-12-04T12:45:00Z</EndTime>
+    <RequestState>Closed</RequestState>
+    <JobOrder>
+      <ID>ORDER-1043-PIZZA-1</ID>
+      <Description>Pepperoni, 12 inch</Description>
+      <StartTime>2026-12-04T12:23:00Z</StartTime>
+      <EndTime>2026-12-04T12:40:00Z</EndTime>
+      <WorkType>Production</WorkType>
+      <Command>Start</Command>
+      <DispatchStatus>Completed</DispatchStatus>
+      <JobOrderParameter>
+        <ID>BAKE-TEMPERATURE</ID>
+        <Value><ValueString>290</ValueString><DataType>integer</DataType><UnitOfMeasure>°C</UnitOfMeasure></Value>
+      </JobOrderParameter>
+      <PersonnelRequirement>
+        <ID>MAKER</ID>
+        <PersonnelClassID>PIZZA-MAKER</PersonnelClassID>
+        <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+      </PersonnelRequirement>
+      <EquipmentRequirement>
+        <ID>RACK</ID>
+        <EquipmentClassID>OVEN-RACK</EquipmentClassID>
+        <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+      </EquipmentRequirement>
+      <MaterialRequirement>
+        <ID>PIZZA</ID>
+        <MaterialDefinitionID>PIZZA-PEPPERONI-12IN</MaterialDefinitionID>
+        <MaterialUse>Material Produced</MaterialUse>
+        <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+      </MaterialRequirement>
+    </JobOrder>
+  </WorkRequest>
+</WorkSchedule>

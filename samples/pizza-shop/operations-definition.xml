@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<OperationsDefinitionInformation xmlns="http://www.mesa.org/xml/B2MML" xmlns:Extended="http://www.mesa.org/xml/B2MML-AllExtensions">
+  <ID>PIZZA-SHOP-DEFINITIONS</ID>
+  <Description>How a pizza is made, and what goes into it</Description>
+  <OperationsDefinition>
+    <ID>MAKE-PIZZA-PEPPERONI-12IN</ID>
+    <Description>Make one 12 inch pepperoni pizza</Description>
+    <Version>1</Version>
+    <OperationsType>Production</OperationsType>
+    <OperationsSegment>
+      <ID>TOP</ID>
+      <Description>Stretch the dough, then sauce and top it</Description>
+      <Duration>PT3M</Duration>
+      <PersonnelSpecification>
+        <ID>MAKER</ID>
+        <PersonnelClassID>PIZZA-MAKER</PersonnelClassID>
+        <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>person</UnitOfMeasure></Quantity>
+      </PersonnelSpecification>
+      <EquipmentSpecification>
+        <ID>TABLE</ID>
+        <EquipmentClassID>PREP-TABLE</EquipmentClassID>
+      </EquipmentSpecification>
+      <MaterialSpecification>
+        <ID>DOUGH</ID>
+        <MaterialDefinitionID>DOUGH-BALL-12IN</MaterialDefinitionID>
+        <MaterialUse>Material Consumed</MaterialUse>
+        <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+      </MaterialSpecification>
+      <MaterialSpecification>
+        <ID>SAUCE</ID>
+        <MaterialDefinitionID>PIZZA-SAUCE-CLASSIC</MaterialDefinitionID>
+        <MaterialUse>Material Consumed</MaterialUse>
+        <Quantity><QuantityString>90</QuantityString><UnitOfMeasure>g</UnitOfMeasure></Quantity>
+      </MaterialSpecification>
+      <MaterialSpecification>
+        <ID>CHEESE</ID>
+        <MaterialDefinitionID>MOZZARELLA-SHREDDED</MaterialDefinitionID>
+        <MaterialUse>Material Consumed</MaterialUse>
+        <Quantity><QuantityString>120</QuantityString><UnitOfMeasure>g</UnitOfMeasure></Quantity>
+      </MaterialSpecification>
+      <MaterialSpecification>
+        <ID>PEPPERONI</ID>
+        <MaterialDefinitionID>PEPPERONI-SLICED</MaterialDefinitionID>
+        <MaterialUse>Material Consumed</MaterialUse>
+        <Quantity><QuantityString>60</QuantityString><UnitOfMeasure>g</UnitOfMeasure></Quantity>
+      </MaterialSpecification>
+    </OperationsSegment>
+    <OperationsSegment>
+      <ID>BAKE</ID>
+      <Description>Bake on one oven rack</Description>
+      <Duration>PT7M</Duration>
+      <ParameterSpecification>
+        <ID>BAKE-TEMPERATURE</ID>
+        <Value><ValueString>290</ValueString><DataType>integer</DataType><UnitOfMeasure>°C</UnitOfMeasure></Value>
+      </ParameterSpecification>
+      <PersonnelSpecification>
+        <ID>OPERATOR</ID>
+        <PersonnelClassID>OVEN-OPERATOR</PersonnelClassID>
+        <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>person</UnitOfMeasure></Quantity>
+      </PersonnelSpecification>
+      <EquipmentSpecification>
+        <ID>RACK</ID>
+        <EquipmentClassID>OVEN-RACK</EquipmentClassID>
+        <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>rack</UnitOfMeasure></Quantity>
+      </EquipmentSpecification>
+      <SegmentDependency>
+        <ID>BAKE-AFTER-TOP</ID>
+        <Dependency>AfterEnd</Dependency>
+        <SegmentID>TOP</SegmentID>
+      </SegmentDependency>
+    </OperationsSegment>
+    <OperationsSegment>
+      <ID>BOX</ID>
+      <Description>Cut and box the pizza</Description>
+      <Duration>PT1M</Duration>
+      <MaterialSpecification>
+        <ID>BOX</ID>
+        <MaterialDefinitionID>PIZZA-BOX-12IN</MaterialDefinitionID>
+        <MaterialUse>Consumable</MaterialUse>
+        <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+      </MaterialSpecification>
+      <MaterialSpecification>
+        <ID>PIZZA</ID>
+        <MaterialDefinitionID>PIZZA-PEPPERONI-12IN</MaterialDefinitionID>
+        <MaterialUse>Material Produced</MaterialUse>
+        <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+      </MaterialSpecification>
+      <SegmentDependency>
+        <ID>BOX-AFTER-BAKE</ID>
+        <Dependency>AfterEnd</Dependency>
+        <SegmentID>BAKE</SegmentID>
+      </SegmentDependency>
+    </OperationsSegment>
+    <OperationsMaterialBillID>BOM-PIZZA-PEPPERONI-12IN</OperationsMaterialBillID>
+  </OperationsDefinition>
+  <OperationsMaterialBill>
+    <ID>BOM-PIZZA-PEPPERONI-12IN</ID>
+    <Description>What goes into one 12 inch pepperoni pizza</Description>
+    <OperationsMaterialBillItem>
+      <ID>DOUGH</ID>
+      <UseType>Consumed</UseType>
+      <MaterialSpecificationID>DOUGH</MaterialSpecificationID>
+      <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+      <Extended:MaterialDefinitionID>DOUGH-BALL-12IN</Extended:MaterialDefinitionID>
+    </OperationsMaterialBillItem>
+    <OperationsMaterialBillItem>
+      <ID>SAUCE</ID>
+      <UseType>Consumed</UseType>
+      <MaterialSpecificationID>SAUCE</MaterialSpecificationID>
+      <Quantity><QuantityString>90</QuantityString><UnitOfMeasure>g</UnitOfMeasure></Quantity>
+      <Extended:MaterialDefinitionID>PIZZA-SAUCE-CLASSIC</Extended:MaterialDefinitionID>
+    </OperationsMaterialBillItem>
+    <OperationsMaterialBillItem>
+      <ID>CHEESE</ID>
+      <UseType>Consumed</UseType>
+      <MaterialSpecificationID>CHEESE</MaterialSpecificationID>
+      <Quantity><QuantityString>120</QuantityString><UnitOfMeasure>g</UnitOfMeasure></Quantity>
+      <Extended:MaterialDefinitionID>MOZZARELLA-SHREDDED</Extended:MaterialDefinitionID>
+    </OperationsMaterialBillItem>
+    <OperationsMaterialBillItem>
+      <ID>PEPPERONI</ID>
+      <UseType>Consumed</UseType>
+      <MaterialSpecificationID>PEPPERONI</MaterialSpecificationID>
+      <Quantity><QuantityString>60</QuantityString><UnitOfMeasure>g</UnitOfMeasure></Quantity>
+      <Extended:MaterialDefinitionID>PEPPERONI-SLICED</Extended:MaterialDefinitionID>
+    </OperationsMaterialBillItem>
+    <OperationsMaterialBillItem>
+      <ID>BOX</ID>
+      <UseType>Consumed</UseType>
+      <MaterialSpecificationID>BOX</MaterialSpecificationID>
+      <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+      <Extended:MaterialDefinitionID>PIZZA-BOX-12IN</Extended:MaterialDefinitionID>
+    </OperationsMaterialBillItem>
+  </OperationsMaterialBill>
+</OperationsDefinitionInformation>

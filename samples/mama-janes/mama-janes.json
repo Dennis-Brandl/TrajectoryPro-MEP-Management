@@ -1,0 +1,3315 @@
+{
+ "workcenters": [
+  {
+   "id": "MAMA-JANES",
+   "name": "Mama Jane's Pizza",
+   "description": "The Mama Jane's chain of pizza shops"
+  },
+  {
+   "id": "MAMA-JANES-FIRST-SHOP",
+   "name": "Mama Jane's First Pizza Shop",
+   "parent": "MAMA-JANES",
+   "description": "The First Pizza Shop in the Mama Jane's chain. Mission Commander work center 'Mama Jane's First Pizza Shop' (type Site)"
+  },
+  {
+   "id": "MAMA-JANES-FIRST-SHOP-COUNTER",
+   "name": "Front Counter",
+   "parent": "MAMA-JANES-FIRST-SHOP",
+   "description": "Where order takers run the Pizza - Counter Order Screen workflow"
+  },
+  {
+   "id": "MAMA-JANES-FIRST-SHOP-KITCHEN",
+   "name": "Kitchen",
+   "parent": "MAMA-JANES-FIRST-SHOP",
+   "description": "Where the Pizza - Make and Cook workflow runs on the Mama Jane's Pizza Environment"
+  }
+ ],
+ "operational-location-classes": [
+  {
+   "id": "PIZZA-SHOP",
+   "description": "A Mama Jane's pizza shop"
+  },
+  {
+   "id": "SHOP-AREA",
+   "description": "An area of a pizza shop"
+  }
+ ],
+ "operational-locations": [
+  {
+   "id": "FIRST-SHOP",
+   "description": "Mama Jane's First Pizza Shop",
+   "operational_location_classes": [
+    "PIZZA-SHOP"
+   ]
+  },
+  {
+   "id": "FIRST-SHOP-COUNTER",
+   "description": "Front counter of the first shop",
+   "parent": "FIRST-SHOP",
+   "operational_location_classes": [
+    "SHOP-AREA"
+   ]
+  },
+  {
+   "id": "FIRST-SHOP-KITCHEN",
+   "description": "Kitchen of the first shop",
+   "parent": "FIRST-SHOP",
+   "operational_location_classes": [
+    "SHOP-AREA"
+   ]
+  }
+ ],
+ "personnel-classes": [
+  {
+   "id": "Order Taker",
+   "description": "Person who can take Pizza Orders (Mission Commander UI role; may run Pizza - Counter Order Screen)"
+  },
+  {
+   "id": "Time Sheet Approver",
+   "description": "Mission Commander UI role"
+  },
+  {
+   "id": "Former Presidents",
+   "description": "Testing role for former presidents (Mission Commander UI role; may run Pizza - Counter Order Screen)"
+  },
+  {
+   "id": "Former Vice President",
+   "description": "Mission Commander UI role"
+  }
+ ],
+ "persons": [
+  {
+   "id": "aaron",
+   "name": "Aaron",
+   "status": "active",
+   "personnel_classes": [
+    "Order Taker",
+    "Former Vice President"
+   ],
+   "operational_location": "FIRST-SHOP-COUNTER",
+   "operational_location_type": "operational location",
+   "description": "Mission Commander user of Mama Jane's First Pizza Shop"
+  },
+  {
+   "id": "alex",
+   "name": "Alexander Hamilton",
+   "status": "active",
+   "personnel_classes": [
+    "Former Presidents",
+    "Time Sheet Approver"
+   ],
+   "operational_location": "FIRST-SHOP-COUNTER",
+   "operational_location_type": "operational location",
+   "description": "Mission Commander user of Mama Jane's First Pizza Shop"
+  },
+  {
+   "id": "george",
+   "name": "George Washington",
+   "status": "active",
+   "personnel_classes": [
+    "Former Presidents",
+    "Order Taker"
+   ],
+   "operational_location": "FIRST-SHOP-COUNTER",
+   "operational_location_type": "operational location",
+   "description": "Mission Commander user of Mama Jane's First Pizza Shop"
+  },
+  {
+   "id": "jane",
+   "name": "Jane Doe",
+   "status": "active",
+   "personnel_classes": [
+    "Time Sheet Approver",
+    "Order Taker"
+   ],
+   "operational_location": "FIRST-SHOP-COUNTER",
+   "operational_location_type": "operational location",
+   "description": "Mission Commander user of Mama Jane's First Pizza Shop"
+  },
+  {
+   "id": "john",
+   "name": "John Adams",
+   "status": "active",
+   "personnel_classes": [
+    "Order Taker",
+    "Former Presidents"
+   ],
+   "operational_location": "FIRST-SHOP-COUNTER",
+   "operational_location_type": "operational location",
+   "description": "Mission Commander user of Mama Jane's First Pizza Shop"
+  },
+  {
+   "id": "johnny",
+   "name": "John Doe",
+   "status": "active",
+   "personnel_classes": [
+    "Former Presidents",
+    "Order Taker"
+   ],
+   "operational_location": "FIRST-SHOP-COUNTER",
+   "operational_location_type": "operational location",
+   "description": "Mission Commander user of Mama Jane's First Pizza Shop"
+  },
+  {
+   "id": "madison",
+   "name": "James Madison",
+   "status": "active",
+   "personnel_classes": [
+    "Former Presidents"
+   ],
+   "operational_location": "FIRST-SHOP-COUNTER",
+   "operational_location_type": "operational location",
+   "description": "Mission Commander user of Mama Jane's First Pizza Shop"
+  },
+  {
+   "id": "monroe",
+   "name": "James Monroe",
+   "status": "active",
+   "personnel_classes": [
+    "Former Presidents"
+   ],
+   "operational_location": "FIRST-SHOP-COUNTER",
+   "operational_location_type": "operational location",
+   "description": "Mission Commander user of Mama Jane's First Pizza Shop"
+  }
+ ],
+ "equipment-classes": [
+  {
+   "id": "PIZZA-SHOP",
+   "equipment_level": "site",
+   "description": "A pizza shop"
+  },
+  {
+   "id": "PIZZA-KITCHEN",
+   "equipment_level": "area",
+   "description": "A pizza kitchen"
+  },
+  {
+   "id": "CRUST-STATION",
+   "equipment_level": "work unit",
+   "description": "Area and equipment to make the pizza crust",
+   "properties": [
+    {
+     "id": "Capacity",
+     "property_type": "class type",
+     "value_unit_of_measure": "pizzas",
+     "description": "Pizzas that can be worked on at once"
+    }
+   ]
+  },
+  {
+   "id": "TOPPINGS-STATION",
+   "equipment_level": "work unit",
+   "description": "Area and equipment to add toppings"
+  },
+  {
+   "id": "PIZZA-OVEN",
+   "equipment_level": "work unit",
+   "description": "Oven used to cook pizzas",
+   "properties": [
+    {
+     "id": "Capacity",
+     "property_type": "class type",
+     "value_unit_of_measure": "pizzas"
+    }
+   ]
+  },
+  {
+   "id": "OVEN-SLOT",
+   "equipment_level": "other",
+   "description": "Slot for cooking a pizza"
+  },
+  {
+   "id": "COOLING-RACK",
+   "equipment_level": "work unit",
+   "description": "Rack where cooked pizzas cool"
+  },
+  {
+   "id": "COOLING-SPACE",
+   "equipment_level": "other",
+   "description": "Space on the cooling rack for one pizza"
+  },
+  {
+   "id": "BOXING-STATION",
+   "equipment_level": "work unit",
+   "description": "Area and equipment used to box pizza and apply box label"
+  }
+ ],
+ "equipment": [
+  {
+   "id": "FIRST-SHOP",
+   "description": "Mama Jane's First Pizza Shop",
+   "equipment_level": "site",
+   "equipment_classes": [
+    "PIZZA-SHOP"
+   ],
+   "status": "available",
+   "operational_location": "FIRST-SHOP",
+   "operational_location_type": "operational location"
+  },
+  {
+   "id": "FIRST-SHOP-KITCHEN",
+   "description": "Kitchen of the first shop",
+   "equipment_level": "area",
+   "equipment_classes": [
+    "PIZZA-KITCHEN"
+   ],
+   "parent": "FIRST-SHOP",
+   "status": "available",
+   "operational_location": "FIRST-SHOP-KITCHEN",
+   "operational_location_type": "operational location"
+  },
+  {
+   "id": "CrustStation",
+   "description": "Area and Equipment to make the Pizza Crust. Mission Commander resource of the Mama Jane's Pizza Environment (binary shared use with pool limits, use limit 2)",
+   "equipment_level": "work unit",
+   "equipment_classes": [
+    "CRUST-STATION"
+   ],
+   "parent": "FIRST-SHOP-KITCHEN",
+   "status": "available",
+   "operational_location": "FIRST-SHOP-KITCHEN",
+   "operational_location_type": "operational location",
+   "properties": [
+    {
+     "id": "Capacity",
+     "value": 2,
+     "value_unit_of_measure": "pizzas",
+     "maps_to": "Capacity"
+    }
+   ]
+  },
+  {
+   "id": "ToppingsStation",
+   "description": "Area and equipment to add toppings. Mission Commander resource of the Mama Jane's Pizza Environment (binary exclusive use)",
+   "equipment_level": "work unit",
+   "equipment_classes": [
+    "TOPPINGS-STATION"
+   ],
+   "parent": "FIRST-SHOP-KITCHEN",
+   "status": "available",
+   "operational_location": "FIRST-SHOP-KITCHEN",
+   "operational_location_type": "operational location"
+  },
+  {
+   "id": "Oven",
+   "description": "Oven used to cook Pizzas. Mission Commander resource of the Mama Jane's Pizza Environment (binary shared use with pool limits, use limit 4)",
+   "equipment_level": "work unit",
+   "equipment_classes": [
+    "PIZZA-OVEN"
+   ],
+   "parent": "FIRST-SHOP-KITCHEN",
+   "status": "available",
+   "operational_location": "FIRST-SHOP-KITCHEN",
+   "operational_location_type": "operational location",
+   "properties": [
+    {
+     "id": "Capacity",
+     "value": 4,
+     "value_unit_of_measure": "pizzas",
+     "maps_to": "Capacity"
+    }
+   ]
+  },
+  {
+   "id": "Oven Slot 1",
+   "description": "Slot 1 of the oven: 'Slot 1' of the OvenSlot named pool of Pizza - Make and Cook",
+   "equipment_level": "other",
+   "equipment_classes": [
+    "OVEN-SLOT"
+   ],
+   "parent": "Oven",
+   "status": "available",
+   "operational_location": "FIRST-SHOP-KITCHEN",
+   "operational_location_type": "operational location"
+  },
+  {
+   "id": "Oven Slot 2",
+   "description": "Slot 2 of the oven: 'Slot 2' of the OvenSlot named pool of Pizza - Make and Cook",
+   "equipment_level": "other",
+   "equipment_classes": [
+    "OVEN-SLOT"
+   ],
+   "parent": "Oven",
+   "status": "available",
+   "operational_location": "FIRST-SHOP-KITCHEN",
+   "operational_location_type": "operational location"
+  },
+  {
+   "id": "Oven Slot 3",
+   "description": "Slot 3 of the oven: 'Slot 3' of the OvenSlot named pool of Pizza - Make and Cook",
+   "equipment_level": "other",
+   "equipment_classes": [
+    "OVEN-SLOT"
+   ],
+   "parent": "Oven",
+   "status": "available",
+   "operational_location": "FIRST-SHOP-KITCHEN",
+   "operational_location_type": "operational location"
+  },
+  {
+   "id": "Oven Slot 4",
+   "description": "Slot 4 of the oven: 'Slot 4' of the OvenSlot named pool of Pizza - Make and Cook",
+   "equipment_level": "other",
+   "equipment_classes": [
+    "OVEN-SLOT"
+   ],
+   "parent": "Oven",
+   "status": "available",
+   "operational_location": "FIRST-SHOP-KITCHEN",
+   "operational_location_type": "operational location"
+  },
+  {
+   "id": "Cooling Rack",
+   "description": "Rack where cooked pizzas cool before boxing",
+   "equipment_level": "work unit",
+   "equipment_classes": [
+    "COOLING-RACK"
+   ],
+   "parent": "FIRST-SHOP-KITCHEN",
+   "status": "available",
+   "operational_location": "FIRST-SHOP-KITCHEN",
+   "operational_location_type": "operational location"
+  },
+  {
+   "id": "Cooling Space 1",
+   "description": "'Space 1' of the CoolingSpace named pool of Pizza - Make and Cook",
+   "equipment_level": "other",
+   "equipment_classes": [
+    "COOLING-SPACE"
+   ],
+   "parent": "Cooling Rack",
+   "status": "available",
+   "operational_location": "FIRST-SHOP-KITCHEN",
+   "operational_location_type": "operational location"
+  },
+  {
+   "id": "Cooling Space 2",
+   "description": "'Space 2' of the CoolingSpace named pool of Pizza - Make and Cook",
+   "equipment_level": "other",
+   "equipment_classes": [
+    "COOLING-SPACE"
+   ],
+   "parent": "Cooling Rack",
+   "status": "available",
+   "operational_location": "FIRST-SHOP-KITCHEN",
+   "operational_location_type": "operational location"
+  },
+  {
+   "id": "BoxingStation",
+   "description": "Area and equipment used to box pizza and apply box label. Mission Commander resource of the Mama Jane's Pizza Environment (binary exclusive use)",
+   "equipment_level": "work unit",
+   "equipment_classes": [
+    "BOXING-STATION"
+   ],
+   "parent": "FIRST-SHOP-KITCHEN",
+   "status": "available",
+   "operational_location": "FIRST-SHOP-KITCHEN",
+   "operational_location_type": "operational location"
+  }
+ ],
+ "material-classes": [
+  {
+   "id": "PIZZA",
+   "description": "A pizza made to order",
+   "properties": [
+    {
+     "id": "Price",
+     "property_type": "class type",
+     "value_unit_of_measure": "USD"
+    },
+    {
+     "id": "OrderCode",
+     "property_type": "class type",
+     "description": "Value the order form and workflows use"
+    }
+   ]
+  },
+  {
+   "id": "CRUST",
+   "description": "Pizza crust style",
+   "properties": [
+    {
+     "id": "PriceExtra",
+     "property_type": "class type",
+     "value_unit_of_measure": "USD"
+    },
+    {
+     "id": "OrderCode",
+     "property_type": "class type"
+    }
+   ]
+  },
+  {
+   "id": "TOPPING",
+   "description": "Pizza topping",
+   "properties": [
+    {
+     "id": "Price",
+     "property_type": "class type",
+     "value": 0.5,
+     "value_unit_of_measure": "USD"
+    },
+    {
+     "id": "OrderCode",
+     "property_type": "class type"
+    }
+   ]
+  },
+  {
+   "id": "PACKAGING",
+   "description": "Pizza box and box label"
+  }
+ ],
+ "material-definitions": [
+  {
+   "id": "PIZZA-SMALL",
+   "description": "Small pizza",
+   "material_classes": [
+    "PIZZA"
+   ],
+   "properties": [
+    {
+     "id": "Price",
+     "value": 3.5,
+     "value_unit_of_measure": "USD",
+     "description": "Base price before crust and toppings"
+    },
+    {
+     "id": "OrderCode",
+     "value": "small"
+    }
+   ]
+  },
+  {
+   "id": "PIZZA-MEDIUM",
+   "description": "Medium pizza",
+   "material_classes": [
+    "PIZZA"
+   ],
+   "properties": [
+    {
+     "id": "Price",
+     "value": 5.5,
+     "value_unit_of_measure": "USD",
+     "description": "Base price before crust and toppings"
+    },
+    {
+     "id": "OrderCode",
+     "value": "medium"
+    }
+   ]
+  },
+  {
+   "id": "PIZZA-LARGE",
+   "description": "Large pizza",
+   "material_classes": [
+    "PIZZA"
+   ],
+   "properties": [
+    {
+     "id": "Price",
+     "value": 7.5,
+     "value_unit_of_measure": "USD",
+     "description": "Base price before crust and toppings"
+    },
+    {
+     "id": "OrderCode",
+     "value": "large"
+    }
+   ]
+  },
+  {
+   "id": "CRUST-THIN",
+   "description": "Classic Thin Crust",
+   "material_classes": [
+    "CRUST"
+   ],
+   "properties": [
+    {
+     "id": "PriceExtra",
+     "value": 0.0,
+     "value_unit_of_measure": "USD"
+    },
+    {
+     "id": "OrderCode",
+     "value": "thin"
+    }
+   ]
+  },
+  {
+   "id": "CRUST-NEWYORK",
+   "description": "New York Style",
+   "material_classes": [
+    "CRUST"
+   ],
+   "properties": [
+    {
+     "id": "PriceExtra",
+     "value": 0.33,
+     "value_unit_of_measure": "USD"
+    },
+    {
+     "id": "OrderCode",
+     "value": "newyork"
+    }
+   ]
+  },
+  {
+   "id": "CRUST-DETROIT",
+   "description": "Detroit Style",
+   "material_classes": [
+    "CRUST"
+   ],
+   "properties": [
+    {
+     "id": "PriceExtra",
+     "value": 0.0,
+     "value_unit_of_measure": "USD"
+    },
+    {
+     "id": "OrderCode",
+     "value": "detroit"
+    }
+   ]
+  },
+  {
+   "id": "CRUST-CHICAGO",
+   "description": "Chicago Style",
+   "material_classes": [
+    "CRUST"
+   ],
+   "properties": [
+    {
+     "id": "PriceExtra",
+     "value": 0.66,
+     "value_unit_of_measure": "USD"
+    },
+    {
+     "id": "OrderCode",
+     "value": "chicago"
+    }
+   ]
+  },
+  {
+   "id": "TOPPING-PEPPERONI",
+   "description": "Pepperoni",
+   "material_classes": [
+    "TOPPING"
+   ],
+   "properties": [
+    {
+     "id": "Price",
+     "value": 0.5,
+     "value_unit_of_measure": "USD"
+    },
+    {
+     "id": "OrderCode",
+     "value": "pepperoni"
+    }
+   ]
+  },
+  {
+   "id": "TOPPING-EXTRACHEESE",
+   "description": "Extra Cheese",
+   "material_classes": [
+    "TOPPING"
+   ],
+   "properties": [
+    {
+     "id": "Price",
+     "value": 0.5,
+     "value_unit_of_measure": "USD"
+    },
+    {
+     "id": "OrderCode",
+     "value": "extracheese"
+    }
+   ]
+  },
+  {
+   "id": "TOPPING-MUSHROOMS",
+   "description": "Mushrooms",
+   "material_classes": [
+    "TOPPING"
+   ],
+   "properties": [
+    {
+     "id": "Price",
+     "value": 0.5,
+     "value_unit_of_measure": "USD"
+    },
+    {
+     "id": "OrderCode",
+     "value": "mushrooms"
+    }
+   ]
+  },
+  {
+   "id": "TOPPING-ONIONS",
+   "description": "Onions",
+   "material_classes": [
+    "TOPPING"
+   ],
+   "properties": [
+    {
+     "id": "Price",
+     "value": 0.5,
+     "value_unit_of_measure": "USD"
+    },
+    {
+     "id": "OrderCode",
+     "value": "onions"
+    }
+   ]
+  },
+  {
+   "id": "TOPPING-SAUSAGE",
+   "description": "Sausage",
+   "material_classes": [
+    "TOPPING"
+   ],
+   "properties": [
+    {
+     "id": "Price",
+     "value": 0.5,
+     "value_unit_of_measure": "USD"
+    },
+    {
+     "id": "OrderCode",
+     "value": "sausage"
+    }
+   ]
+  },
+  {
+   "id": "PIZZA-BOX",
+   "description": "Pizza box",
+   "material_classes": [
+    "PACKAGING"
+   ]
+  },
+  {
+   "id": "BOX-LABEL",
+   "description": "Box label with the order number",
+   "material_classes": [
+    "PACKAGING"
+   ]
+  }
+ ],
+ "operations-definitions": [
+  {
+   "id": "OD-COUNTER-ORDER",
+   "description": "Take a pizza order at the counter (Pizza - Counter Order Screen)",
+   "version": "1.0.0",
+   "operations_type": "production",
+   "definition_type": "instance",
+   "workflow_ids": [
+    "589bdf50-398e-40df-802d-1cc0cb74a32a"
+   ],
+   "segments": [
+    {
+     "id": "SELECT-PIZZA",
+     "description": "Select Pizza and Ingredients (user interaction): size, crust, toppings and customer name",
+     "personnel_specifications": [
+      {
+       "id": "ORDER-TAKER",
+       "personnel_class": "Order Taker",
+       "quantity": 1,
+       "personnel_use": "Takes the order",
+       "operational_location": "FIRST-SHOP-COUNTER",
+       "operational_location_type": "operational location"
+      }
+     ]
+    },
+    {
+     "id": "CALCULATE-PRICE",
+     "description": "Calculate Price (script): size price + crust extra + 0.50 per topping",
+     "parameter_specifications": [
+      {
+       "id": "SizePrice",
+       "description": "Small 3.50, Medium 5.50, Large 7.50",
+       "value_unit_of_measure": "USD"
+      },
+      {
+       "id": "CrustExtra",
+       "description": "New York 0.33, Chicago 0.66, others 0",
+       "value_unit_of_measure": "USD"
+      },
+      {
+       "id": "ToppingPrice",
+       "value": 0.5,
+       "value_unit_of_measure": "USD"
+      }
+     ]
+    },
+    {
+     "id": "CONFIRM-ORDER",
+     "description": "Order and Payment OK (yes/no)",
+     "personnel_specifications": [
+      {
+       "id": "ORDER-TAKER",
+       "personnel_class": "Order Taker",
+       "quantity": 1,
+       "operational_location": "FIRST-SHOP-COUNTER",
+       "operational_location_type": "operational location"
+      }
+     ]
+    },
+    {
+     "id": "START-MAKE-AND-COOK",
+     "description": "Create and Start Runtime Workflow: starts Pizza - Make and Cook through Mission Broker",
+     "parameter_specifications": [
+      {
+       "id": "OrderNumber",
+       "description": "Order number"
+      },
+      {
+       "id": "Size",
+       "description": "small, medium or large"
+      },
+      {
+       "id": "Crust",
+       "description": "thin, newyork, detroit or chicago"
+      },
+      {
+       "id": "Toppings",
+       "description": "JSON list of topping codes"
+      }
+     ]
+    },
+    {
+     "id": "RESET-ORDER",
+     "description": "Reset Order Information (script): next order number, clear the order"
+    }
+   ],
+   "segment_dependencies": [
+    {
+     "id": "SELECT-PIZZA-THEN-CALCULATE-PRICE",
+     "from_segment": "SELECT-PIZZA",
+     "to_segment": "CALCULATE-PRICE",
+     "dependency_type": "after end"
+    },
+    {
+     "id": "CALCULATE-PRICE-THEN-CONFIRM-ORDER",
+     "from_segment": "CALCULATE-PRICE",
+     "to_segment": "CONFIRM-ORDER",
+     "dependency_type": "after end"
+    },
+    {
+     "id": "CONFIRM-ORDER-THEN-START-MAKE-AND-COOK",
+     "from_segment": "CONFIRM-ORDER",
+     "to_segment": "START-MAKE-AND-COOK",
+     "dependency_type": "after end"
+    },
+    {
+     "id": "START-MAKE-AND-COOK-THEN-RESET-ORDER",
+     "from_segment": "START-MAKE-AND-COOK",
+     "to_segment": "RESET-ORDER",
+     "dependency_type": "after end"
+    }
+   ]
+  },
+  {
+   "id": "OD-MAKE-AND-COOK",
+   "description": "Make, cook and box one pizza (Pizza - Make and Cook)",
+   "version": "1.1.0",
+   "operations_type": "production",
+   "definition_type": "instance",
+   "workflow_ids": [
+    "c22a084b-a62f-441c-9cda-c97e7c096b84"
+   ],
+   "segments": [
+    {
+     "id": "MAKE-CRUST",
+     "description": "Make Crust (action Make Crust: Size, Crust)",
+     "parameter_specifications": [
+      {
+       "id": "Size",
+       "description": "small, medium or large"
+      },
+      {
+       "id": "Crust",
+       "description": "thin, newyork, detroit or chicago"
+      }
+     ],
+     "equipment_specifications": [
+      {
+       "id": "CRUST-STATION",
+       "equipment_class": "CRUST-STATION",
+       "quantity": 1,
+       "equipment_use": "Make crust",
+       "operational_location": "FIRST-SHOP-KITCHEN",
+       "operational_location_type": "operational location",
+       "equipment": "CrustStation"
+      }
+     ],
+     "material_specifications": [
+      {
+       "id": "CRUST",
+       "material_use": "material consumed",
+       "quantity": 1,
+       "quantity_unit_of_measure": "each",
+       "material_class": "CRUST"
+      }
+     ]
+    },
+    {
+     "id": "ADD-TOPPINGS",
+     "description": "Add Toppings (action Add Toppings: Size, Toppings)",
+     "parameter_specifications": [
+      {
+       "id": "Size",
+       "description": "small, medium or large"
+      },
+      {
+       "id": "Toppings",
+       "description": "JSON list of topping codes"
+      }
+     ],
+     "equipment_specifications": [
+      {
+       "id": "TOPPINGS-STATION",
+       "equipment_class": "TOPPINGS-STATION",
+       "quantity": 1,
+       "equipment_use": "Add toppings",
+       "operational_location": "FIRST-SHOP-KITCHEN",
+       "operational_location_type": "operational location",
+       "equipment": "ToppingsStation"
+      }
+     ],
+     "material_specifications": [
+      {
+       "id": "TOPPINGS",
+       "material_use": "material consumed",
+       "description": "One of each topping ordered",
+       "material_class": "TOPPING"
+      }
+     ]
+    },
+    {
+     "id": "COOK-PIZZA",
+     "description": "Cook Pizza (action Cook Pizza: Crust). An error, timeout or abort is caught as OverCooked: the pizza is discarded and the workflow restarts clean",
+     "parameter_specifications": [
+      {
+       "id": "Crust",
+       "description": "thin, newyork, detroit or chicago"
+      }
+     ],
+     "equipment_specifications": [
+      {
+       "id": "OVEN",
+       "equipment_class": "PIZZA-OVEN",
+       "quantity": 1,
+       "equipment_use": "Cook",
+       "operational_location": "FIRST-SHOP-KITCHEN",
+       "operational_location_type": "operational location",
+       "equipment": "Oven"
+      },
+      {
+       "id": "OVEN-SLOT",
+       "equipment_class": "OVEN-SLOT",
+       "quantity": 1,
+       "equipment_use": "Cook",
+       "operational_location": "FIRST-SHOP-KITCHEN",
+       "operational_location_type": "operational location"
+      }
+     ]
+    },
+    {
+     "id": "REMOVE-FROM-OVEN",
+     "description": "Remove From Oven (action Remove From Oven: OvenSlot, CoolingSpace)",
+     "equipment_specifications": [
+      {
+       "id": "COOLING-SPACE",
+       "equipment_class": "COOLING-SPACE",
+       "quantity": 1,
+       "equipment_use": "Cool",
+       "operational_location": "FIRST-SHOP-KITCHEN",
+       "operational_location_type": "operational location"
+      }
+     ]
+    },
+    {
+     "id": "MOVE-TO-BOXING",
+     "description": "Move To Boxing (action Move To Boxing: CoolingSpace)",
+     "equipment_specifications": [
+      {
+       "id": "BOXING-STATION",
+       "equipment_class": "BOXING-STATION",
+       "quantity": 1,
+       "equipment_use": "Box",
+       "operational_location": "FIRST-SHOP-KITCHEN",
+       "operational_location_type": "operational location",
+       "equipment": "BoxingStation"
+      }
+     ]
+    },
+    {
+     "id": "BOX-AND-LABEL",
+     "description": "Box and Label (action Box and Label: OrderNumber, Size)",
+     "parameter_specifications": [
+      {
+       "id": "OrderNumber",
+       "description": "Order number"
+      },
+      {
+       "id": "Size",
+       "description": "small, medium or large"
+      }
+     ],
+     "equipment_specifications": [
+      {
+       "id": "BOXING-STATION",
+       "equipment_class": "BOXING-STATION",
+       "quantity": 1,
+       "equipment_use": "Box",
+       "operational_location": "FIRST-SHOP-KITCHEN",
+       "operational_location_type": "operational location",
+       "equipment": "BoxingStation"
+      }
+     ],
+     "material_specifications": [
+      {
+       "id": "BOX",
+       "material_use": "material consumed",
+       "quantity": 1,
+       "quantity_unit_of_measure": "each",
+       "material_definition": "PIZZA-BOX"
+      },
+      {
+       "id": "LABEL",
+       "material_use": "material consumed",
+       "quantity": 1,
+       "quantity_unit_of_measure": "each",
+       "material_definition": "BOX-LABEL"
+      },
+      {
+       "id": "PIZZA",
+       "material_use": "material produced",
+       "quantity": 1,
+       "quantity_unit_of_measure": "each",
+       "material_class": "PIZZA"
+      }
+     ]
+    }
+   ],
+   "segment_dependencies": [
+    {
+     "id": "MAKE-CRUST-THEN-ADD-TOPPINGS",
+     "from_segment": "MAKE-CRUST",
+     "to_segment": "ADD-TOPPINGS",
+     "dependency_type": "after end"
+    },
+    {
+     "id": "ADD-TOPPINGS-THEN-COOK-PIZZA",
+     "from_segment": "ADD-TOPPINGS",
+     "to_segment": "COOK-PIZZA",
+     "dependency_type": "after end"
+    },
+    {
+     "id": "COOK-PIZZA-THEN-REMOVE-FROM-OVEN",
+     "from_segment": "COOK-PIZZA",
+     "to_segment": "REMOVE-FROM-OVEN",
+     "dependency_type": "after end"
+    },
+    {
+     "id": "REMOVE-FROM-OVEN-THEN-MOVE-TO-BOXING",
+     "from_segment": "REMOVE-FROM-OVEN",
+     "to_segment": "MOVE-TO-BOXING",
+     "dependency_type": "after end"
+    },
+    {
+     "id": "MOVE-TO-BOXING-THEN-BOX-AND-LABEL",
+     "from_segment": "MOVE-TO-BOXING",
+     "to_segment": "BOX-AND-LABEL",
+     "dependency_type": "after end"
+    }
+   ]
+  }
+ ],
+ "work-masters": [
+  {
+   "id": "WM-COUNTER-ORDER",
+   "description": "Pizza - Counter Order Screen",
+   "version": "1.0.0",
+   "work_type": "production",
+   "definition_type": "instance",
+   "operations_definitions": [
+    "OD-COUNTER-ORDER"
+   ],
+   "operations_segments": [
+    "SELECT-PIZZA",
+    "CALCULATE-PRICE",
+    "CONFIRM-ORDER",
+    "START-MAKE-AND-COOK",
+    "RESET-ORDER"
+   ],
+   "workflow_ids": [
+    "589bdf50-398e-40df-802d-1cc0cb74a32a"
+   ],
+   "personnel_specifications": [
+    {
+     "id": "ORDER-TAKER",
+     "personnel_class": "Order Taker",
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-COUNTER",
+     "operational_location_type": "operational location"
+    }
+   ]
+  },
+  {
+   "id": "WM-MAKE-AND-COOK",
+   "description": "Pizza - Make and Cook: simulation of making and cooking the pizza, using the environment's resources",
+   "version": "1.1.0",
+   "work_type": "production",
+   "definition_type": "instance",
+   "operations_definitions": [
+    "OD-MAKE-AND-COOK"
+   ],
+   "operations_segments": [
+    "MAKE-CRUST",
+    "ADD-TOPPINGS",
+    "COOK-PIZZA",
+    "REMOVE-FROM-OVEN",
+    "MOVE-TO-BOXING",
+    "BOX-AND-LABEL"
+   ],
+   "workflow_ids": [
+    "c22a084b-a62f-441c-9cda-c97e7c096b84"
+   ],
+   "parameter_specifications": [
+    {
+     "id": "OrderNumber",
+     "description": "Order number"
+    },
+    {
+     "id": "Size",
+     "description": "small, medium or large"
+    },
+    {
+     "id": "Crust",
+     "description": "thin, newyork, detroit or chicago"
+    },
+    {
+     "id": "Toppings",
+     "description": "JSON list of topping codes"
+    }
+   ],
+   "equipment_specifications": [
+    {
+     "id": "CRUST-STATION",
+     "equipment_class": "CRUST-STATION",
+     "quantity": 1,
+     "equipment_use": "Make crust",
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location",
+     "equipment": "CrustStation"
+    },
+    {
+     "id": "TOPPINGS-STATION",
+     "equipment_class": "TOPPINGS-STATION",
+     "quantity": 1,
+     "equipment_use": "Add toppings",
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location",
+     "equipment": "ToppingsStation"
+    },
+    {
+     "id": "OVEN-SLOT",
+     "equipment_class": "OVEN-SLOT",
+     "quantity": 1,
+     "equipment_use": "Cook",
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "COOLING-SPACE",
+     "equipment_class": "COOLING-SPACE",
+     "quantity": 1,
+     "equipment_use": "Cool",
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "BOXING-STATION",
+     "equipment_class": "BOXING-STATION",
+     "quantity": 1,
+     "equipment_use": "Box",
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location",
+     "equipment": "BoxingStation"
+    }
+   ],
+   "material_specifications": [
+    {
+     "id": "CRUST",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_class": "CRUST"
+    },
+    {
+     "id": "TOPPINGS",
+     "material_use": "material consumed",
+     "description": "One of each topping ordered",
+     "material_class": "TOPPING"
+    },
+    {
+     "id": "BOX",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definition": "PIZZA-BOX"
+    },
+    {
+     "id": "LABEL",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definition": "BOX-LABEL"
+    },
+    {
+     "id": "PIZZA",
+     "material_use": "material produced",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_class": "PIZZA"
+    }
+   ]
+  }
+ ],
+ "work-master-capabilities": [
+  {
+   "id": "WMC-COUNTER-ORDER",
+   "description": "Order takers who can run Pizza - Counter Order Screen",
+   "work_masters": [
+    "WM-COUNTER-ORDER"
+   ],
+   "workflow_ids": [
+    "589bdf50-398e-40df-802d-1cc0cb74a32a"
+   ],
+   "operations_type": "production",
+   "capability_type": "total",
+   "start_time": "2026-12-07T11:00:00-05:00",
+   "end_time": "2026-12-07T22:00:00-05:00",
+   "personnel_capabilities": [
+    {
+     "id": "ORDER-TAKERS",
+     "capability_type": "total",
+     "personnel_classes": [
+      "Order Taker"
+     ],
+     "persons": [
+      "aaron",
+      "george",
+      "jane",
+      "john",
+      "johnny"
+     ],
+     "quantity": 5,
+     "operational_location": "FIRST-SHOP-COUNTER",
+     "operational_location_type": "operational location"
+    }
+   ]
+  },
+  {
+   "id": "WMC-MAKE-AND-COOK",
+   "description": "Pizzas the kitchen can have in each step of Pizza - Make and Cook at once",
+   "work_masters": [
+    "WM-MAKE-AND-COOK"
+   ],
+   "workflow_ids": [
+    "c22a084b-a62f-441c-9cda-c97e7c096b84"
+   ],
+   "operations_type": "production",
+   "capability_type": "total",
+   "start_time": "2026-12-07T11:00:00-05:00",
+   "end_time": "2026-12-07T22:00:00-05:00",
+   "equipment_capabilities": [
+    {
+     "id": "CRUST",
+     "capability_type": "total",
+     "equipment": [
+      "CrustStation"
+     ],
+     "quantity": 2,
+     "quantity_unit_of_measure": "pizzas",
+     "description": "Use limit 2",
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "TOPPINGS",
+     "capability_type": "total",
+     "equipment": [
+      "ToppingsStation"
+     ],
+     "quantity": 1,
+     "quantity_unit_of_measure": "pizzas",
+     "description": "Exclusive use",
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "OVEN",
+     "capability_type": "total",
+     "equipment": [
+      "Oven"
+     ],
+     "quantity": 4,
+     "quantity_unit_of_measure": "pizzas",
+     "description": "Use limit 4: the four oven slots",
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "COOLING",
+     "capability_type": "total",
+     "equipment": [
+      "Cooling Rack"
+     ],
+     "quantity": 2,
+     "quantity_unit_of_measure": "pizzas",
+     "description": "Two cooling spaces",
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "BOXING",
+     "capability_type": "total",
+     "equipment": [
+      "BoxingStation"
+     ],
+     "quantity": 1,
+     "quantity_unit_of_measure": "pizzas",
+     "description": "Exclusive use",
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    }
+   ]
+  }
+ ],
+ "work-capabilities": [
+  {
+   "id": "WCAP-FIRST-SHOP-KITCHEN",
+   "description": "Pizza-making capability of the first shop's kitchen on 2026-12-07: the oven's four slots limit it",
+   "operations_type": "production",
+   "capability_type": "available",
+   "start_time": "2026-12-07T11:00:00-05:00",
+   "end_time": "2026-12-07T22:00:00-05:00",
+   "work_master_capabilities": [
+    "WMC-MAKE-AND-COOK"
+   ],
+   "workflow_id": "c22a084b-a62f-441c-9cda-c97e7c096b84",
+   "equipment_capabilities": [
+    {
+     "id": "OVEN",
+     "capability_type": "total",
+     "equipment": [
+      "Oven"
+     ],
+     "quantity": 4,
+     "quantity_unit_of_measure": "pizzas",
+     "description": "All four slots in service",
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    }
+   ]
+  }
+ ],
+ "operations-schedules": [
+  {
+   "id": "OPS-SCHEDULE-2026-12-07",
+   "description": "Mama Jane's First Pizza Shop, 2026-12-07",
+   "operations_type": "production",
+   "start_time": "2026-12-07T11:00:00-05:00",
+   "end_time": "2026-12-07T22:00:00-05:00",
+   "published_date": "2026-12-07T10:30:00-05:00",
+   "schedule_state": "completed",
+   "workflow_ids": [
+    "589bdf50-398e-40df-802d-1cc0cb74a32a",
+    "c22a084b-a62f-441c-9cda-c97e7c096b84"
+   ]
+  }
+ ],
+ "operations-requests": [
+  {
+   "id": "OPS-REQUEST-2026-12-07",
+   "description": "Pizzas to order",
+   "operations_schedule": "OPS-SCHEDULE-2026-12-07",
+   "operations_type": "production",
+   "start_time": "2026-12-07T11:00:00-05:00",
+   "end_time": "2026-12-07T22:00:00-05:00",
+   "request_state": "completed",
+   "operations_definitions": [
+    "OD-COUNTER-ORDER",
+    "OD-MAKE-AND-COOK"
+   ],
+   "workflow_ids": [
+    "589bdf50-398e-40df-802d-1cc0cb74a32a",
+    "c22a084b-a62f-441c-9cda-c97e7c096b84"
+   ]
+  }
+ ],
+ "operations-performances": [
+  {
+   "id": "OPS-PERFORMANCE-2026-12-07",
+   "description": "What the first shop made on 2026-12-07",
+   "operations_type": "production",
+   "start_time": "2026-12-07T11:00:00-05:00",
+   "end_time": "2026-12-07T22:00:00-05:00",
+   "performance_state": "closed",
+   "published_date": "2026-12-07T22:15:00-05:00",
+   "operations_schedules": [
+    "OPS-SCHEDULE-2026-12-07"
+   ],
+   "workflow_ids": [
+    "589bdf50-398e-40df-802d-1cc0cb74a32a",
+    "c22a084b-a62f-441c-9cda-c97e7c096b84"
+   ]
+  }
+ ],
+ "operations-responses": [
+  {
+   "id": "OPS-RESPONSE-2026-12-07",
+   "description": "5 orders, 5 pizzas",
+   "operations_performance": "OPS-PERFORMANCE-2026-12-07",
+   "operations_type": "production",
+   "start_time": "2026-12-07T11:42:00-05:00",
+   "end_time": "2026-12-07T18:40:00-05:00",
+   "response_state": "completed",
+   "operations_requests": [
+    "OPS-REQUEST-2026-12-07"
+   ],
+   "operations_definitions": [
+    "OD-COUNTER-ORDER",
+    "OD-MAKE-AND-COOK"
+   ],
+   "workflow_ids": [
+    "589bdf50-398e-40df-802d-1cc0cb74a32a",
+    "c22a084b-a62f-441c-9cda-c97e7c096b84"
+   ]
+  }
+ ],
+ "work-schedules": [
+  {
+   "id": "FIRST-SHOP-2026-12-07",
+   "description": "Orders taken at the counter of the first shop on 2026-12-07",
+   "work_type": "production",
+   "start_time": "2026-12-07T11:00:00-05:00",
+   "end_time": "2026-12-07T22:00:00-05:00",
+   "published_date": "2026-12-07T10:30:00-05:00",
+   "schedule_state": "completed",
+   "workflow_id": "589bdf50-398e-40df-802d-1cc0cb74a32a"
+  }
+ ],
+ "work-requests": [
+  {
+   "id": "ORDER-101",
+   "description": "Order 101 for Pat: Small Classic Thin Crust, Pepperoni, 4.00 USD",
+   "work_schedule": "FIRST-SHOP-2026-12-07",
+   "work_type": "production",
+   "start_time": "2026-12-07T11:42:00-05:00",
+   "end_time": "2026-12-07T12:02:00-05:00",
+   "request_state": "completed",
+   "workflow_id": "589bdf50-398e-40df-802d-1cc0cb74a32a",
+   "operations_requests": [
+    "OPS-REQUEST-2026-12-07"
+   ]
+  },
+  {
+   "id": "ORDER-102",
+   "description": "Order 102 for Sam: Large New York Style, Extra Cheese, Mushrooms, 8.83 USD",
+   "work_schedule": "FIRST-SHOP-2026-12-07",
+   "work_type": "production",
+   "start_time": "2026-12-07T12:05:00-05:00",
+   "end_time": "2026-12-07T12:25:00-05:00",
+   "request_state": "completed",
+   "workflow_id": "589bdf50-398e-40df-802d-1cc0cb74a32a",
+   "operations_requests": [
+    "OPS-REQUEST-2026-12-07"
+   ]
+  },
+  {
+   "id": "ORDER-103",
+   "description": "Order 103 for Lee: Medium Chicago Style, Sausage, Onions, Pepperoni, 7.66 USD",
+   "work_schedule": "FIRST-SHOP-2026-12-07",
+   "work_type": "production",
+   "start_time": "2026-12-07T12:07:00-05:00",
+   "end_time": "2026-12-07T12:27:00-05:00",
+   "request_state": "completed",
+   "workflow_id": "589bdf50-398e-40df-802d-1cc0cb74a32a",
+   "operations_requests": [
+    "OPS-REQUEST-2026-12-07"
+   ]
+  },
+  {
+   "id": "ORDER-104",
+   "description": "Order 104 for Robin: Large Detroit Style, 7.50 USD",
+   "work_schedule": "FIRST-SHOP-2026-12-07",
+   "work_type": "production",
+   "start_time": "2026-12-07T12:31:00-05:00",
+   "end_time": "2026-12-07T13:03:00-05:00",
+   "request_state": "completed",
+   "workflow_id": "589bdf50-398e-40df-802d-1cc0cb74a32a",
+   "operations_requests": [
+    "OPS-REQUEST-2026-12-07"
+   ]
+  },
+  {
+   "id": "ORDER-105",
+   "description": "Order 105 for Chris: Medium Classic Thin Crust, Extra Cheese, 6.00 USD",
+   "work_schedule": "FIRST-SHOP-2026-12-07",
+   "work_type": "production",
+   "start_time": "2026-12-07T18:15:00-05:00",
+   "end_time": "2026-12-07T18:35:00-05:00",
+   "request_state": "completed",
+   "workflow_id": "589bdf50-398e-40df-802d-1cc0cb74a32a",
+   "operations_requests": [
+    "OPS-REQUEST-2026-12-07"
+   ]
+  }
+ ],
+ "job-orders": [
+  {
+   "id": "ORDER-101-COUNTER",
+   "description": "Take order 101 at the counter",
+   "work_request": "ORDER-101",
+   "work_type": "production",
+   "work_master": "WM-COUNTER-ORDER",
+   "work_master_version": "1.0.0",
+   "workflow_id": "589bdf50-398e-40df-802d-1cc0cb74a32a",
+   "start_time": "2026-12-07T11:42:00-05:00",
+   "end_time": "2026-12-07T11:44:00-05:00",
+   "dispatch_status": "completed",
+   "personnel_requirements": [
+    {
+     "id": "ORDER-TAKER",
+     "personnel_classes": [
+      "Order Taker"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-COUNTER",
+     "operational_location_type": "operational location"
+    }
+   ]
+  },
+  {
+   "id": "ORDER-101-PIZZA",
+   "description": "Make and cook order 101: Small Classic Thin Crust, Pepperoni",
+   "work_request": "ORDER-101",
+   "work_type": "production",
+   "work_master": "WM-MAKE-AND-COOK",
+   "work_master_version": "1.1.0",
+   "workflow_id": "c22a084b-a62f-441c-9cda-c97e7c096b84",
+   "start_time": "2026-12-07T11:44:00-05:00",
+   "end_time": "2026-12-07T12:02:00-05:00",
+   "dispatch_status": "completed",
+   "job_order_parameters": [
+    {
+     "id": "OrderNumber",
+     "value": "101"
+    },
+    {
+     "id": "Size",
+     "value": "small"
+    },
+    {
+     "id": "Crust",
+     "value": "thin"
+    },
+    {
+     "id": "Toppings",
+     "value": [
+      "pepperoni"
+     ]
+    }
+   ],
+   "equipment_requirements": [
+    {
+     "id": "CRUST-STATION",
+     "equipment": [
+      "CrustStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "TOPPINGS-STATION",
+     "equipment": [
+      "ToppingsStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "OVEN-SLOT",
+     "equipment_classes": [
+      "OVEN-SLOT"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "COOLING-SPACE",
+     "equipment_classes": [
+      "COOLING-SPACE"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "BOXING-STATION",
+     "equipment": [
+      "BoxingStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    }
+   ],
+   "material_requirements": [
+    {
+     "id": "CRUST",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "CRUST-THIN"
+     ]
+    },
+    {
+     "id": "TOPPING-PEPPERONI",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "TOPPING-PEPPERONI"
+     ]
+    },
+    {
+     "id": "BOX",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "PIZZA-BOX"
+     ]
+    },
+    {
+     "id": "LABEL",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "BOX-LABEL"
+     ]
+    },
+    {
+     "id": "PIZZA",
+     "material_use": "material produced",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "PIZZA-SMALL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ORDER-102-COUNTER",
+   "description": "Take order 102 at the counter",
+   "work_request": "ORDER-102",
+   "work_type": "production",
+   "work_master": "WM-COUNTER-ORDER",
+   "work_master_version": "1.0.0",
+   "workflow_id": "589bdf50-398e-40df-802d-1cc0cb74a32a",
+   "start_time": "2026-12-07T12:05:00-05:00",
+   "end_time": "2026-12-07T12:07:00-05:00",
+   "dispatch_status": "completed",
+   "personnel_requirements": [
+    {
+     "id": "ORDER-TAKER",
+     "personnel_classes": [
+      "Order Taker"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-COUNTER",
+     "operational_location_type": "operational location"
+    }
+   ]
+  },
+  {
+   "id": "ORDER-102-PIZZA",
+   "description": "Make and cook order 102: Large New York Style, Extra Cheese, Mushrooms",
+   "work_request": "ORDER-102",
+   "work_type": "production",
+   "work_master": "WM-MAKE-AND-COOK",
+   "work_master_version": "1.1.0",
+   "workflow_id": "c22a084b-a62f-441c-9cda-c97e7c096b84",
+   "start_time": "2026-12-07T12:07:00-05:00",
+   "end_time": "2026-12-07T12:25:00-05:00",
+   "dispatch_status": "completed",
+   "job_order_parameters": [
+    {
+     "id": "OrderNumber",
+     "value": "102"
+    },
+    {
+     "id": "Size",
+     "value": "large"
+    },
+    {
+     "id": "Crust",
+     "value": "newyork"
+    },
+    {
+     "id": "Toppings",
+     "value": [
+      "extracheese",
+      "mushrooms"
+     ]
+    }
+   ],
+   "equipment_requirements": [
+    {
+     "id": "CRUST-STATION",
+     "equipment": [
+      "CrustStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "TOPPINGS-STATION",
+     "equipment": [
+      "ToppingsStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "OVEN-SLOT",
+     "equipment_classes": [
+      "OVEN-SLOT"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "COOLING-SPACE",
+     "equipment_classes": [
+      "COOLING-SPACE"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "BOXING-STATION",
+     "equipment": [
+      "BoxingStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    }
+   ],
+   "material_requirements": [
+    {
+     "id": "CRUST",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "CRUST-NEWYORK"
+     ]
+    },
+    {
+     "id": "TOPPING-EXTRACHEESE",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "TOPPING-EXTRACHEESE"
+     ]
+    },
+    {
+     "id": "TOPPING-MUSHROOMS",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "TOPPING-MUSHROOMS"
+     ]
+    },
+    {
+     "id": "BOX",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "PIZZA-BOX"
+     ]
+    },
+    {
+     "id": "LABEL",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "BOX-LABEL"
+     ]
+    },
+    {
+     "id": "PIZZA",
+     "material_use": "material produced",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "PIZZA-LARGE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ORDER-103-COUNTER",
+   "description": "Take order 103 at the counter",
+   "work_request": "ORDER-103",
+   "work_type": "production",
+   "work_master": "WM-COUNTER-ORDER",
+   "work_master_version": "1.0.0",
+   "workflow_id": "589bdf50-398e-40df-802d-1cc0cb74a32a",
+   "start_time": "2026-12-07T12:07:00-05:00",
+   "end_time": "2026-12-07T12:09:00-05:00",
+   "dispatch_status": "completed",
+   "personnel_requirements": [
+    {
+     "id": "ORDER-TAKER",
+     "personnel_classes": [
+      "Order Taker"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-COUNTER",
+     "operational_location_type": "operational location"
+    }
+   ]
+  },
+  {
+   "id": "ORDER-103-PIZZA",
+   "description": "Make and cook order 103: Medium Chicago Style, Sausage, Onions, Pepperoni",
+   "work_request": "ORDER-103",
+   "work_type": "production",
+   "work_master": "WM-MAKE-AND-COOK",
+   "work_master_version": "1.1.0",
+   "workflow_id": "c22a084b-a62f-441c-9cda-c97e7c096b84",
+   "start_time": "2026-12-07T12:09:00-05:00",
+   "end_time": "2026-12-07T12:27:00-05:00",
+   "dispatch_status": "completed",
+   "job_order_parameters": [
+    {
+     "id": "OrderNumber",
+     "value": "103"
+    },
+    {
+     "id": "Size",
+     "value": "medium"
+    },
+    {
+     "id": "Crust",
+     "value": "chicago"
+    },
+    {
+     "id": "Toppings",
+     "value": [
+      "sausage",
+      "onions",
+      "pepperoni"
+     ]
+    }
+   ],
+   "equipment_requirements": [
+    {
+     "id": "CRUST-STATION",
+     "equipment": [
+      "CrustStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "TOPPINGS-STATION",
+     "equipment": [
+      "ToppingsStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "OVEN-SLOT",
+     "equipment_classes": [
+      "OVEN-SLOT"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "COOLING-SPACE",
+     "equipment_classes": [
+      "COOLING-SPACE"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "BOXING-STATION",
+     "equipment": [
+      "BoxingStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    }
+   ],
+   "material_requirements": [
+    {
+     "id": "CRUST",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "CRUST-CHICAGO"
+     ]
+    },
+    {
+     "id": "TOPPING-SAUSAGE",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "TOPPING-SAUSAGE"
+     ]
+    },
+    {
+     "id": "TOPPING-ONIONS",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "TOPPING-ONIONS"
+     ]
+    },
+    {
+     "id": "TOPPING-PEPPERONI",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "TOPPING-PEPPERONI"
+     ]
+    },
+    {
+     "id": "BOX",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "PIZZA-BOX"
+     ]
+    },
+    {
+     "id": "LABEL",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "BOX-LABEL"
+     ]
+    },
+    {
+     "id": "PIZZA",
+     "material_use": "material produced",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "PIZZA-MEDIUM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ORDER-104-COUNTER",
+   "description": "Take order 104 at the counter",
+   "work_request": "ORDER-104",
+   "work_type": "production",
+   "work_master": "WM-COUNTER-ORDER",
+   "work_master_version": "1.0.0",
+   "workflow_id": "589bdf50-398e-40df-802d-1cc0cb74a32a",
+   "start_time": "2026-12-07T12:31:00-05:00",
+   "end_time": "2026-12-07T12:33:00-05:00",
+   "dispatch_status": "completed",
+   "personnel_requirements": [
+    {
+     "id": "ORDER-TAKER",
+     "personnel_classes": [
+      "Order Taker"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-COUNTER",
+     "operational_location_type": "operational location"
+    }
+   ]
+  },
+  {
+   "id": "ORDER-104-PIZZA",
+   "description": "Make and cook order 104: Large Detroit Style",
+   "work_request": "ORDER-104",
+   "work_type": "production",
+   "work_master": "WM-MAKE-AND-COOK",
+   "work_master_version": "1.1.0",
+   "workflow_id": "c22a084b-a62f-441c-9cda-c97e7c096b84",
+   "start_time": "2026-12-07T12:33:00-05:00",
+   "end_time": "2026-12-07T13:03:00-05:00",
+   "dispatch_status": "completed",
+   "job_order_parameters": [
+    {
+     "id": "OrderNumber",
+     "value": "104"
+    },
+    {
+     "id": "Size",
+     "value": "large"
+    },
+    {
+     "id": "Crust",
+     "value": "detroit"
+    },
+    {
+     "id": "Toppings",
+     "value": []
+    }
+   ],
+   "equipment_requirements": [
+    {
+     "id": "CRUST-STATION",
+     "equipment": [
+      "CrustStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "TOPPINGS-STATION",
+     "equipment": [
+      "ToppingsStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "OVEN-SLOT",
+     "equipment_classes": [
+      "OVEN-SLOT"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "COOLING-SPACE",
+     "equipment_classes": [
+      "COOLING-SPACE"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "BOXING-STATION",
+     "equipment": [
+      "BoxingStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    }
+   ],
+   "material_requirements": [
+    {
+     "id": "CRUST",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "CRUST-DETROIT"
+     ]
+    },
+    {
+     "id": "BOX",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "PIZZA-BOX"
+     ]
+    },
+    {
+     "id": "LABEL",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "BOX-LABEL"
+     ]
+    },
+    {
+     "id": "PIZZA",
+     "material_use": "material produced",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "PIZZA-LARGE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ORDER-105-COUNTER",
+   "description": "Take order 105 at the counter",
+   "work_request": "ORDER-105",
+   "work_type": "production",
+   "work_master": "WM-COUNTER-ORDER",
+   "work_master_version": "1.0.0",
+   "workflow_id": "589bdf50-398e-40df-802d-1cc0cb74a32a",
+   "start_time": "2026-12-07T18:15:00-05:00",
+   "end_time": "2026-12-07T18:17:00-05:00",
+   "dispatch_status": "completed",
+   "personnel_requirements": [
+    {
+     "id": "ORDER-TAKER",
+     "personnel_classes": [
+      "Order Taker"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-COUNTER",
+     "operational_location_type": "operational location"
+    }
+   ]
+  },
+  {
+   "id": "ORDER-105-PIZZA",
+   "description": "Make and cook order 105: Medium Classic Thin Crust, Extra Cheese",
+   "work_request": "ORDER-105",
+   "work_type": "production",
+   "work_master": "WM-MAKE-AND-COOK",
+   "work_master_version": "1.1.0",
+   "workflow_id": "c22a084b-a62f-441c-9cda-c97e7c096b84",
+   "start_time": "2026-12-07T18:17:00-05:00",
+   "end_time": "2026-12-07T18:35:00-05:00",
+   "dispatch_status": "completed",
+   "job_order_parameters": [
+    {
+     "id": "OrderNumber",
+     "value": "105"
+    },
+    {
+     "id": "Size",
+     "value": "medium"
+    },
+    {
+     "id": "Crust",
+     "value": "thin"
+    },
+    {
+     "id": "Toppings",
+     "value": [
+      "extracheese"
+     ]
+    }
+   ],
+   "equipment_requirements": [
+    {
+     "id": "CRUST-STATION",
+     "equipment": [
+      "CrustStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "TOPPINGS-STATION",
+     "equipment": [
+      "ToppingsStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "OVEN-SLOT",
+     "equipment_classes": [
+      "OVEN-SLOT"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "COOLING-SPACE",
+     "equipment_classes": [
+      "COOLING-SPACE"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "BOXING-STATION",
+     "equipment": [
+      "BoxingStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    }
+   ],
+   "material_requirements": [
+    {
+     "id": "CRUST",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "CRUST-THIN"
+     ]
+    },
+    {
+     "id": "TOPPING-EXTRACHEESE",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "TOPPING-EXTRACHEESE"
+     ]
+    },
+    {
+     "id": "BOX",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "PIZZA-BOX"
+     ]
+    },
+    {
+     "id": "LABEL",
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "BOX-LABEL"
+     ]
+    },
+    {
+     "id": "PIZZA",
+     "material_use": "material produced",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "material_definitions": [
+      "PIZZA-MEDIUM"
+     ]
+    }
+   ]
+  }
+ ],
+ "work-performances": [
+  {
+   "id": "FIRST-SHOP-2026-12-07-DONE",
+   "description": "What the first shop made on 2026-12-07",
+   "work_type": "production",
+   "start_time": "2026-12-07T11:00:00-05:00",
+   "end_time": "2026-12-07T22:00:00-05:00",
+   "published_date": "2026-12-07T22:15:00-05:00",
+   "work_state": "closed",
+   "work_schedule": "FIRST-SHOP-2026-12-07",
+   "workflow_id": "589bdf50-398e-40df-802d-1cc0cb74a32a"
+  }
+ ],
+ "work-responses": [
+  {
+   "id": "ORDER-101-DONE",
+   "description": "Order 101 for Pat: boxed and labelled",
+   "work_performance": "FIRST-SHOP-2026-12-07-DONE",
+   "work_type": "production",
+   "start_time": "2026-12-07T11:42:00-05:00",
+   "end_time": "2026-12-07T12:02:00-05:00",
+   "response_state": "completed",
+   "work_request": "ORDER-101",
+   "workflow_id": "589bdf50-398e-40df-802d-1cc0cb74a32a"
+  },
+  {
+   "id": "ORDER-102-DONE",
+   "description": "Order 102 for Sam: boxed and labelled",
+   "work_performance": "FIRST-SHOP-2026-12-07-DONE",
+   "work_type": "production",
+   "start_time": "2026-12-07T12:05:00-05:00",
+   "end_time": "2026-12-07T12:25:00-05:00",
+   "response_state": "completed",
+   "work_request": "ORDER-102",
+   "workflow_id": "589bdf50-398e-40df-802d-1cc0cb74a32a"
+  },
+  {
+   "id": "ORDER-103-DONE",
+   "description": "Order 103 for Lee: boxed and labelled",
+   "work_performance": "FIRST-SHOP-2026-12-07-DONE",
+   "work_type": "production",
+   "start_time": "2026-12-07T12:07:00-05:00",
+   "end_time": "2026-12-07T12:27:00-05:00",
+   "response_state": "completed",
+   "work_request": "ORDER-103",
+   "workflow_id": "589bdf50-398e-40df-802d-1cc0cb74a32a"
+  },
+  {
+   "id": "ORDER-104-DONE",
+   "description": "Order 104 for Robin: boxed and labelled",
+   "work_performance": "FIRST-SHOP-2026-12-07-DONE",
+   "work_type": "production",
+   "start_time": "2026-12-07T12:31:00-05:00",
+   "end_time": "2026-12-07T13:03:00-05:00",
+   "response_state": "completed",
+   "work_request": "ORDER-104",
+   "workflow_id": "589bdf50-398e-40df-802d-1cc0cb74a32a"
+  },
+  {
+   "id": "ORDER-105-DONE",
+   "description": "Order 105 for Chris: boxed and labelled",
+   "work_performance": "FIRST-SHOP-2026-12-07-DONE",
+   "work_type": "production",
+   "start_time": "2026-12-07T18:15:00-05:00",
+   "end_time": "2026-12-07T18:35:00-05:00",
+   "response_state": "completed",
+   "work_request": "ORDER-105",
+   "workflow_id": "589bdf50-398e-40df-802d-1cc0cb74a32a"
+  }
+ ],
+ "job-responses": [
+  {
+   "id": "ORDER-101-COUNTER-DONE",
+   "description": "Order 101 taken by jane",
+   "work_response": "ORDER-101-DONE",
+   "job_order": "ORDER-101-COUNTER",
+   "work_type": "production",
+   "start_time": "2026-12-07T11:42:00-05:00",
+   "end_time": "2026-12-07T11:44:00-05:00",
+   "job_state": "completed",
+   "work_master": "WM-COUNTER-ORDER",
+   "workflow_id": "589bdf50-398e-40df-802d-1cc0cb74a32a",
+   "job_response_data": [
+    {
+     "id": "CustomerName",
+     "value": "Pat"
+    },
+    {
+     "id": "Cost",
+     "value": "4.00",
+     "value_unit_of_measure": "USD"
+    },
+    {
+     "id": "OrderNumber",
+     "value": "101"
+    },
+    {
+     "id": "Size",
+     "value": "small"
+    },
+    {
+     "id": "Crust",
+     "value": "thin"
+    },
+    {
+     "id": "Toppings",
+     "value": [
+      "pepperoni"
+     ]
+    }
+   ],
+   "personnel_actuals": [
+    {
+     "id": "ORDER-TAKER",
+     "persons": [
+      "jane"
+     ],
+     "personnel_classes": [
+      "Order Taker"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-COUNTER",
+     "operational_location_type": "operational location"
+    }
+   ]
+  },
+  {
+   "id": "ORDER-101-PIZZA-DONE",
+   "description": "Order 101 made",
+   "work_response": "ORDER-101-DONE",
+   "job_order": "ORDER-101-PIZZA",
+   "work_type": "production",
+   "start_time": "2026-12-07T11:44:00-05:00",
+   "end_time": "2026-12-07T12:02:00-05:00",
+   "job_state": "completed",
+   "work_master": "WM-MAKE-AND-COOK",
+   "workflow_id": "c22a084b-a62f-441c-9cda-c97e7c096b84",
+   "job_response_data": [
+    {
+     "id": "OrderNumber",
+     "value": "101"
+    },
+    {
+     "id": "Size",
+     "value": "small"
+    },
+    {
+     "id": "Crust",
+     "value": "thin"
+    },
+    {
+     "id": "Toppings",
+     "value": [
+      "pepperoni"
+     ]
+    },
+    {
+     "id": "CookTime",
+     "value": 7,
+     "value_unit_of_measure": "min"
+    },
+    {
+     "id": "OvenSlotUsed",
+     "value": "Slot 1"
+    },
+    {
+     "id": "CoolingSpaceUsed",
+     "value": "Space 1"
+    }
+   ],
+   "equipment_actuals": [
+    {
+     "id": "CRUST-STATION",
+     "equipment": [
+      "CrustStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "TOPPINGS-STATION",
+     "equipment": [
+      "ToppingsStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "OVEN-SLOT",
+     "equipment": [
+      "Oven Slot 1"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "COOLING-SPACE",
+     "equipment": [
+      "Cooling Space 1"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "BOXING-STATION",
+     "equipment": [
+      "BoxingStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    }
+   ],
+   "material_actuals": [
+    {
+     "id": "CRUST",
+     "material_definitions": [
+      "CRUST-THIN"
+     ],
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    },
+    {
+     "id": "TOPPING-PEPPERONI",
+     "material_definitions": [
+      "TOPPING-PEPPERONI"
+     ],
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    },
+    {
+     "id": "BOX",
+     "material_definitions": [
+      "PIZZA-BOX"
+     ],
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    },
+    {
+     "id": "LABEL",
+     "material_definitions": [
+      "BOX-LABEL"
+     ],
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    },
+    {
+     "id": "PIZZA",
+     "material_definitions": [
+      "PIZZA-SMALL"
+     ],
+     "material_use": "material produced",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    }
+   ]
+  },
+  {
+   "id": "ORDER-102-COUNTER-DONE",
+   "description": "Order 102 taken by george",
+   "work_response": "ORDER-102-DONE",
+   "job_order": "ORDER-102-COUNTER",
+   "work_type": "production",
+   "start_time": "2026-12-07T12:05:00-05:00",
+   "end_time": "2026-12-07T12:07:00-05:00",
+   "job_state": "completed",
+   "work_master": "WM-COUNTER-ORDER",
+   "workflow_id": "589bdf50-398e-40df-802d-1cc0cb74a32a",
+   "job_response_data": [
+    {
+     "id": "CustomerName",
+     "value": "Sam"
+    },
+    {
+     "id": "Cost",
+     "value": "8.83",
+     "value_unit_of_measure": "USD"
+    },
+    {
+     "id": "OrderNumber",
+     "value": "102"
+    },
+    {
+     "id": "Size",
+     "value": "large"
+    },
+    {
+     "id": "Crust",
+     "value": "newyork"
+    },
+    {
+     "id": "Toppings",
+     "value": [
+      "extracheese",
+      "mushrooms"
+     ]
+    }
+   ],
+   "personnel_actuals": [
+    {
+     "id": "ORDER-TAKER",
+     "persons": [
+      "george"
+     ],
+     "personnel_classes": [
+      "Order Taker"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-COUNTER",
+     "operational_location_type": "operational location"
+    }
+   ]
+  },
+  {
+   "id": "ORDER-102-PIZZA-DONE",
+   "description": "Order 102 made",
+   "work_response": "ORDER-102-DONE",
+   "job_order": "ORDER-102-PIZZA",
+   "work_type": "production",
+   "start_time": "2026-12-07T12:07:00-05:00",
+   "end_time": "2026-12-07T12:25:00-05:00",
+   "job_state": "completed",
+   "work_master": "WM-MAKE-AND-COOK",
+   "workflow_id": "c22a084b-a62f-441c-9cda-c97e7c096b84",
+   "job_response_data": [
+    {
+     "id": "OrderNumber",
+     "value": "102"
+    },
+    {
+     "id": "Size",
+     "value": "large"
+    },
+    {
+     "id": "Crust",
+     "value": "newyork"
+    },
+    {
+     "id": "Toppings",
+     "value": [
+      "extracheese",
+      "mushrooms"
+     ]
+    },
+    {
+     "id": "CookTime",
+     "value": 7,
+     "value_unit_of_measure": "min"
+    },
+    {
+     "id": "OvenSlotUsed",
+     "value": "Slot 2"
+    },
+    {
+     "id": "CoolingSpaceUsed",
+     "value": "Space 2"
+    }
+   ],
+   "equipment_actuals": [
+    {
+     "id": "CRUST-STATION",
+     "equipment": [
+      "CrustStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "TOPPINGS-STATION",
+     "equipment": [
+      "ToppingsStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "OVEN-SLOT",
+     "equipment": [
+      "Oven Slot 2"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "COOLING-SPACE",
+     "equipment": [
+      "Cooling Space 2"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "BOXING-STATION",
+     "equipment": [
+      "BoxingStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    }
+   ],
+   "material_actuals": [
+    {
+     "id": "CRUST",
+     "material_definitions": [
+      "CRUST-NEWYORK"
+     ],
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    },
+    {
+     "id": "TOPPING-EXTRACHEESE",
+     "material_definitions": [
+      "TOPPING-EXTRACHEESE"
+     ],
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    },
+    {
+     "id": "TOPPING-MUSHROOMS",
+     "material_definitions": [
+      "TOPPING-MUSHROOMS"
+     ],
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    },
+    {
+     "id": "BOX",
+     "material_definitions": [
+      "PIZZA-BOX"
+     ],
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    },
+    {
+     "id": "LABEL",
+     "material_definitions": [
+      "BOX-LABEL"
+     ],
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    },
+    {
+     "id": "PIZZA",
+     "material_definitions": [
+      "PIZZA-LARGE"
+     ],
+     "material_use": "material produced",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    }
+   ]
+  },
+  {
+   "id": "ORDER-103-COUNTER-DONE",
+   "description": "Order 103 taken by aaron",
+   "work_response": "ORDER-103-DONE",
+   "job_order": "ORDER-103-COUNTER",
+   "work_type": "production",
+   "start_time": "2026-12-07T12:07:00-05:00",
+   "end_time": "2026-12-07T12:09:00-05:00",
+   "job_state": "completed",
+   "work_master": "WM-COUNTER-ORDER",
+   "workflow_id": "589bdf50-398e-40df-802d-1cc0cb74a32a",
+   "job_response_data": [
+    {
+     "id": "CustomerName",
+     "value": "Lee"
+    },
+    {
+     "id": "Cost",
+     "value": "7.66",
+     "value_unit_of_measure": "USD"
+    },
+    {
+     "id": "OrderNumber",
+     "value": "103"
+    },
+    {
+     "id": "Size",
+     "value": "medium"
+    },
+    {
+     "id": "Crust",
+     "value": "chicago"
+    },
+    {
+     "id": "Toppings",
+     "value": [
+      "sausage",
+      "onions",
+      "pepperoni"
+     ]
+    }
+   ],
+   "personnel_actuals": [
+    {
+     "id": "ORDER-TAKER",
+     "persons": [
+      "aaron"
+     ],
+     "personnel_classes": [
+      "Order Taker"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-COUNTER",
+     "operational_location_type": "operational location"
+    }
+   ]
+  },
+  {
+   "id": "ORDER-103-PIZZA-DONE",
+   "description": "Order 103 made",
+   "work_response": "ORDER-103-DONE",
+   "job_order": "ORDER-103-PIZZA",
+   "work_type": "production",
+   "start_time": "2026-12-07T12:09:00-05:00",
+   "end_time": "2026-12-07T12:27:00-05:00",
+   "job_state": "completed",
+   "work_master": "WM-MAKE-AND-COOK",
+   "workflow_id": "c22a084b-a62f-441c-9cda-c97e7c096b84",
+   "job_response_data": [
+    {
+     "id": "OrderNumber",
+     "value": "103"
+    },
+    {
+     "id": "Size",
+     "value": "medium"
+    },
+    {
+     "id": "Crust",
+     "value": "chicago"
+    },
+    {
+     "id": "Toppings",
+     "value": [
+      "sausage",
+      "onions",
+      "pepperoni"
+     ]
+    },
+    {
+     "id": "CookTime",
+     "value": 7,
+     "value_unit_of_measure": "min"
+    },
+    {
+     "id": "OvenSlotUsed",
+     "value": "Slot 3"
+    },
+    {
+     "id": "CoolingSpaceUsed",
+     "value": "Space 1"
+    }
+   ],
+   "equipment_actuals": [
+    {
+     "id": "CRUST-STATION",
+     "equipment": [
+      "CrustStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "TOPPINGS-STATION",
+     "equipment": [
+      "ToppingsStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "OVEN-SLOT",
+     "equipment": [
+      "Oven Slot 3"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "COOLING-SPACE",
+     "equipment": [
+      "Cooling Space 1"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "BOXING-STATION",
+     "equipment": [
+      "BoxingStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    }
+   ],
+   "material_actuals": [
+    {
+     "id": "CRUST",
+     "material_definitions": [
+      "CRUST-CHICAGO"
+     ],
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    },
+    {
+     "id": "TOPPING-SAUSAGE",
+     "material_definitions": [
+      "TOPPING-SAUSAGE"
+     ],
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    },
+    {
+     "id": "TOPPING-ONIONS",
+     "material_definitions": [
+      "TOPPING-ONIONS"
+     ],
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    },
+    {
+     "id": "TOPPING-PEPPERONI",
+     "material_definitions": [
+      "TOPPING-PEPPERONI"
+     ],
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    },
+    {
+     "id": "BOX",
+     "material_definitions": [
+      "PIZZA-BOX"
+     ],
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    },
+    {
+     "id": "LABEL",
+     "material_definitions": [
+      "BOX-LABEL"
+     ],
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    },
+    {
+     "id": "PIZZA",
+     "material_definitions": [
+      "PIZZA-MEDIUM"
+     ],
+     "material_use": "material produced",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    }
+   ]
+  },
+  {
+   "id": "ORDER-104-COUNTER-DONE",
+   "description": "Order 104 taken by john",
+   "work_response": "ORDER-104-DONE",
+   "job_order": "ORDER-104-COUNTER",
+   "work_type": "production",
+   "start_time": "2026-12-07T12:31:00-05:00",
+   "end_time": "2026-12-07T12:33:00-05:00",
+   "job_state": "completed",
+   "work_master": "WM-COUNTER-ORDER",
+   "workflow_id": "589bdf50-398e-40df-802d-1cc0cb74a32a",
+   "job_response_data": [
+    {
+     "id": "CustomerName",
+     "value": "Robin"
+    },
+    {
+     "id": "Cost",
+     "value": "7.50",
+     "value_unit_of_measure": "USD"
+    },
+    {
+     "id": "OrderNumber",
+     "value": "104"
+    },
+    {
+     "id": "Size",
+     "value": "large"
+    },
+    {
+     "id": "Crust",
+     "value": "detroit"
+    },
+    {
+     "id": "Toppings",
+     "value": []
+    }
+   ],
+   "personnel_actuals": [
+    {
+     "id": "ORDER-TAKER",
+     "persons": [
+      "john"
+     ],
+     "personnel_classes": [
+      "Order Taker"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-COUNTER",
+     "operational_location_type": "operational location"
+    }
+   ]
+  },
+  {
+   "id": "ORDER-104-PIZZA-DONE",
+   "description": "Order 104 made: overcooked once, discarded and made again",
+   "work_response": "ORDER-104-DONE",
+   "job_order": "ORDER-104-PIZZA",
+   "work_type": "production",
+   "start_time": "2026-12-07T12:33:00-05:00",
+   "end_time": "2026-12-07T13:03:00-05:00",
+   "job_state": "completed",
+   "work_master": "WM-MAKE-AND-COOK",
+   "workflow_id": "c22a084b-a62f-441c-9cda-c97e7c096b84",
+   "job_response_data": [
+    {
+     "id": "OrderNumber",
+     "value": "104"
+    },
+    {
+     "id": "Size",
+     "value": "large"
+    },
+    {
+     "id": "Crust",
+     "value": "detroit"
+    },
+    {
+     "id": "Toppings",
+     "value": []
+    },
+    {
+     "id": "CookTime",
+     "value": 11,
+     "value_unit_of_measure": "min"
+    },
+    {
+     "id": "OvenSlotUsed",
+     "value": "Slot 1"
+    },
+    {
+     "id": "CoolingSpaceUsed",
+     "value": "Space 2"
+    },
+    {
+     "id": "OverCooked",
+     "value": "Cook Pizza timed out; pizza discarded and the workflow restarted clean"
+    }
+   ],
+   "equipment_actuals": [
+    {
+     "id": "CRUST-STATION",
+     "equipment": [
+      "CrustStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "TOPPINGS-STATION",
+     "equipment": [
+      "ToppingsStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "OVEN-SLOT",
+     "equipment": [
+      "Oven Slot 1"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "COOLING-SPACE",
+     "equipment": [
+      "Cooling Space 2"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "BOXING-STATION",
+     "equipment": [
+      "BoxingStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    }
+   ],
+   "material_actuals": [
+    {
+     "id": "CRUST",
+     "material_definitions": [
+      "CRUST-DETROIT"
+     ],
+     "material_use": "material consumed",
+     "quantity": 2,
+     "quantity_unit_of_measure": "each"
+    },
+    {
+     "id": "BOX",
+     "material_definitions": [
+      "PIZZA-BOX"
+     ],
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    },
+    {
+     "id": "LABEL",
+     "material_definitions": [
+      "BOX-LABEL"
+     ],
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    },
+    {
+     "id": "PIZZA",
+     "material_definitions": [
+      "PIZZA-LARGE"
+     ],
+     "material_use": "material produced",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    },
+    {
+     "id": "DISCARDED",
+     "material_definitions": [
+      "PIZZA-LARGE"
+     ],
+     "material_use": "by-product produced",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each",
+     "description": "Overcooked pizza thrown away by Discard Pizza"
+    }
+   ]
+  },
+  {
+   "id": "ORDER-105-COUNTER-DONE",
+   "description": "Order 105 taken by johnny",
+   "work_response": "ORDER-105-DONE",
+   "job_order": "ORDER-105-COUNTER",
+   "work_type": "production",
+   "start_time": "2026-12-07T18:15:00-05:00",
+   "end_time": "2026-12-07T18:17:00-05:00",
+   "job_state": "completed",
+   "work_master": "WM-COUNTER-ORDER",
+   "workflow_id": "589bdf50-398e-40df-802d-1cc0cb74a32a",
+   "job_response_data": [
+    {
+     "id": "CustomerName",
+     "value": "Chris"
+    },
+    {
+     "id": "Cost",
+     "value": "6.00",
+     "value_unit_of_measure": "USD"
+    },
+    {
+     "id": "OrderNumber",
+     "value": "105"
+    },
+    {
+     "id": "Size",
+     "value": "medium"
+    },
+    {
+     "id": "Crust",
+     "value": "thin"
+    },
+    {
+     "id": "Toppings",
+     "value": [
+      "extracheese"
+     ]
+    }
+   ],
+   "personnel_actuals": [
+    {
+     "id": "ORDER-TAKER",
+     "persons": [
+      "johnny"
+     ],
+     "personnel_classes": [
+      "Order Taker"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-COUNTER",
+     "operational_location_type": "operational location"
+    }
+   ]
+  },
+  {
+   "id": "ORDER-105-PIZZA-DONE",
+   "description": "Order 105 made",
+   "work_response": "ORDER-105-DONE",
+   "job_order": "ORDER-105-PIZZA",
+   "work_type": "production",
+   "start_time": "2026-12-07T18:17:00-05:00",
+   "end_time": "2026-12-07T18:35:00-05:00",
+   "job_state": "completed",
+   "work_master": "WM-MAKE-AND-COOK",
+   "workflow_id": "c22a084b-a62f-441c-9cda-c97e7c096b84",
+   "job_response_data": [
+    {
+     "id": "OrderNumber",
+     "value": "105"
+    },
+    {
+     "id": "Size",
+     "value": "medium"
+    },
+    {
+     "id": "Crust",
+     "value": "thin"
+    },
+    {
+     "id": "Toppings",
+     "value": [
+      "extracheese"
+     ]
+    },
+    {
+     "id": "CookTime",
+     "value": 7,
+     "value_unit_of_measure": "min"
+    },
+    {
+     "id": "OvenSlotUsed",
+     "value": "Slot 4"
+    },
+    {
+     "id": "CoolingSpaceUsed",
+     "value": "Space 1"
+    }
+   ],
+   "equipment_actuals": [
+    {
+     "id": "CRUST-STATION",
+     "equipment": [
+      "CrustStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "TOPPINGS-STATION",
+     "equipment": [
+      "ToppingsStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "OVEN-SLOT",
+     "equipment": [
+      "Oven Slot 4"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "COOLING-SPACE",
+     "equipment": [
+      "Cooling Space 1"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    },
+    {
+     "id": "BOXING-STATION",
+     "equipment": [
+      "BoxingStation"
+     ],
+     "quantity": 1,
+     "operational_location": "FIRST-SHOP-KITCHEN",
+     "operational_location_type": "operational location"
+    }
+   ],
+   "material_actuals": [
+    {
+     "id": "CRUST",
+     "material_definitions": [
+      "CRUST-THIN"
+     ],
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    },
+    {
+     "id": "TOPPING-EXTRACHEESE",
+     "material_definitions": [
+      "TOPPING-EXTRACHEESE"
+     ],
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    },
+    {
+     "id": "BOX",
+     "material_definitions": [
+      "PIZZA-BOX"
+     ],
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    },
+    {
+     "id": "LABEL",
+     "material_definitions": [
+      "BOX-LABEL"
+     ],
+     "material_use": "material consumed",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    },
+    {
+     "id": "PIZZA",
+     "material_definitions": [
+      "PIZZA-MEDIUM"
+     ],
+     "material_use": "material produced",
+     "quantity": 1,
+     "quantity_unit_of_measure": "each"
+    }
+   ]
+  }
+ ]
+}

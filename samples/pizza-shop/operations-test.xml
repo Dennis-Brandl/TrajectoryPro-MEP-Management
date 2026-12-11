@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<OperationsTestInformation xmlns="http://www.mesa.org/xml/B2MML" xmlns:Extended="http://www.mesa.org/xml/B2MML-AllExtensions">
+  <ID>PIZZA-SHOP-TESTS</ID>
+  <Description>Checks the shop runs, and their results</Description>
+  <TestSpecification>
+    <ID>SAUCE-RECEIVING-CHECK</ID>
+    <Description>Check every delivery of sauce before it is put away</Description>
+    <Version>1</Version>
+    <TestSampleSize><ValueString>1</ValueString><DataType>integer</DataType><UnitOfMeasure>can</UnitOfMeasure></TestSampleSize>
+    <PhysicalSampleRequired>false</PhysicalSampleRequired>
+    <TestSpecificationCriteria>
+      <ID>ACCEPT</ID>
+      <Sequence>1</Sequence>
+      <Expression>RECEIVING-TEMPERATURE &lt;= 25 and SEAL-INTACT == true</Expression>
+      <Result>Pass</Result>
+    </TestSpecificationCriteria>
+    <TestSpecificationCriteria>
+      <ID>REJECT</ID>
+      <Description>Anything else</Description>
+      <Sequence>2</Sequence>
+      <Result>Fail</Result>
+    </TestSpecificationCriteria>
+    <EvaluatedProperty>
+      <ID>RECEIVING-TEMPERATURE</ID>
+      <Description>Surface temperature of the cans on arrival</Description>
+    </EvaluatedProperty>
+    <EvaluatedProperty>
+      <ID>SEAL-INTACT</ID>
+      <Description>No dented, bulging or leaking cans</Description>
+    </EvaluatedProperty>
+    <TestableObjectID>PIZZA-SAUCE-CLASSIC</TestableObjectID>
+  </TestSpecification>
+  <TestSpecification>
+    <ID>CHILLED-RECEIVING-CHECK</ID>
+    <Description>Chilled deliveries must arrive at or below 5 °C</Description>
+    <Version>1</Version>
+    <TestSpecificationCriteria>
+      <ID>ACCEPT</ID>
+      <Sequence>1</Sequence>
+      <Expression>RECEIVING-TEMPERATURE &lt;= 5</Expression>
+      <Result>Pass</Result>
+    </TestSpecificationCriteria>
+    <TestSpecificationCriteria>
+      <ID>REJECT</ID>
+      <Sequence>2</Sequence>
+      <Result>Fail</Result>
+    </TestSpecificationCriteria>
+    <EvaluatedProperty>
+      <ID>RECEIVING-TEMPERATURE</ID>
+    </EvaluatedProperty>
+    <Extended:TestableObject><Extended:ObjectType>material class</Extended:ObjectType><Extended:ObjectID>CHEESE</Extended:ObjectID></Extended:TestableObject>
+    <Extended:TestableObject><Extended:ObjectType>material class</Extended:ObjectType><Extended:ObjectID>TOPPING</Extended:ObjectID></Extended:TestableObject>
+  </TestSpecification>
+  <TestSpecification>
+    <ID>COOLER-TEMP-CHECK</ID>
+    <Description>Read the cooler thermometer every four hours</Description>
+    <Version>2</Version>
+    <RecurrenceTimeInterval>PT4H</RecurrenceTimeInterval>
+    <TestSpecificationCriteria>
+      <ID>IN-RANGE</ID>
+      <Sequence>1</Sequence>
+      <Expression>TEMPERATURE &lt;= 5</Expression>
+      <Result>Pass</Result>
+    </TestSpecificationCriteria>
+    <TestSpecificationCriteria>
+      <ID>TOO-WARM</ID>
+      <Sequence>2</Sequence>
+      <Result>Fail</Result>
+    </TestSpecificationCriteria>
+    <EvaluatedProperty>
+      <ID>TEMPERATURE</ID>
+    </EvaluatedProperty>
+    <TestableObjectID>COOLER-1</TestableObjectID>
+  </TestSpecification>
+  <TestSpecification>
+    <ID>FOOD-HANDLER-CERT</ID>
+    <Description>A pizza maker must hold a food handler certificate that has not expired</Description>
+    <Version>1</Version>
+    <TestSpecificationCriteria>
+      <ID>VALID</ID>
+      <Sequence>1</Sequence>
+      <Expression>FOOD-HANDLER-CERT-EXPIRES &gt; today</Expression>
+      <Result>Qualified</Result>
+    </TestSpecificationCriteria>
+    <TestSpecificationCriteria>
+      <ID>LAPSED</ID>
+      <Sequence>2</Sequence>
+      <Result>Not qualified</Result>
+    </TestSpecificationCriteria>
+    <EvaluatedProperty>
+      <ID>FOOD-HANDLER-CERT-EXPIRES</ID>
+      <TestableObjectPropertyID>FOOD-HANDLER-CERT-EXPIRES</TestableObjectPropertyID>
+    </EvaluatedProperty>
+    <TestableObjectID>PIZZA-MAKER</TestableObjectID>
+  </TestSpecification>
+  <TestResult>
+    <ID>SAUCE-LOT-S5521-RECEIVING</ID>
+    <Description>Receiving check by Maria Rossi</Description>
+    <EvaluationDate>2026-11-30T08:15:00Z</EvaluationDate>
+    <TestableObjectID>SAUCE-LOT-S5521</TestableObjectID>
+    <EvaluatedCriterionResult>Pass</EvaluatedCriterionResult>
+    <PropertyMeasurement>
+      <ID>RECEIVING-TEMPERATURE</ID>
+      <MeasurementDate>2026-11-30T08:12:00Z</MeasurementDate>
+      <Value><ValueString>17.5</ValueString><DataType>double</DataType><UnitOfMeasure>°C</UnitOfMeasure></Value>
+    </PropertyMeasurement>
+    <PropertyMeasurement>
+      <ID>SEAL-INTACT</ID>
+      <MeasurementDate>2026-11-30T08:13:00Z</MeasurementDate>
+      <Value><ValueString>true</ValueString><DataType>boolean</DataType></Value>
+    </PropertyMeasurement>
+    <Extended:TestSpecificationID>SAUCE-RECEIVING-CHECK</Extended:TestSpecificationID>
+  </TestResult>
+  <TestResult>
+    <ID>MUSH-LOT-U1182-RECEIVING</ID>
+    <Description>Receiving check by Maria Rossi; delivery van refrigeration had failed</Description>
+    <EvaluationDate>2026-12-04T07:40:00Z</EvaluationDate>
+    <TestableObjectID>MUSH-LOT-U1182</TestableObjectID>
+    <EvaluatedCriterionResult>Fail</EvaluatedCriterionResult>
+    <PropertyMeasurement>
+      <ID>RECEIVING-TEMPERATURE</ID>
+      <MeasurementDate>2026-12-04T07:38:00Z</MeasurementDate>
+      <Value><ValueString>11</ValueString><DataType>double</DataType><UnitOfMeasure>°C</UnitOfMeasure></Value>
+    </PropertyMeasurement>
+    <Extended:TestSpecificationID>CHILLED-RECEIVING-CHECK</Extended:TestSpecificationID>
+  </TestResult>
+  <TestResult>
+    <ID>COOLER-1-CHECK-20261204-0800</ID>
+    <EvaluationDate>2026-12-04T08:00:00Z</EvaluationDate>
+    <Expiration>2026-12-04T12:00:00Z</Expiration>
+    <TestableObjectID>COOLER-1</TestableObjectID>
+    <EvaluatedCriterionResult>Pass</EvaluatedCriterionResult>
+    <PropertyMeasurement>
+      <ID>TEMPERATURE</ID>
+      <MeasurementDate>2026-12-04T08:00:00Z</MeasurementDate>
+      <Value><ValueString>3.2</ValueString><DataType>double</DataType><UnitOfMeasure>°C</UnitOfMeasure></Value>
+    </PropertyMeasurement>
+    <Extended:TestSpecificationID>COOLER-TEMP-CHECK</Extended:TestSpecificationID>
+  </TestResult>
+</OperationsTestInformation>

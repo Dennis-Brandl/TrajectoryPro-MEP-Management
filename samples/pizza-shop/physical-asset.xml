@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PhysicalAssetInformation xmlns="http://www.mesa.org/xml/B2MML" xmlns:Extended="http://www.mesa.org/xml/B2MML-AllExtensions">
+  <ID>PIZZA-SHOP-ASSETS</ID>
+  <Description>The physical machines, by serial number</Description>
+  <PhysicalAsset>
+    <ID>ASSET-OVEN-A</ID>
+    <Description>Deck oven, serial D2-48213</Description>
+    <FixedAssetID>FA-0001</FixedAssetID>
+    <VendorID>D2-48213</VendorID>
+    <PhysicalLocation><Location>KITCHEN</Location><LocationType>Operational Location</LocationType></PhysicalLocation>
+    <EquipmentAssetMapping>
+      <EquipmentID>OVEN-1</EquipmentID>
+      <PhysicalAssetID>ASSET-OVEN-A</PhysicalAssetID>
+      <StartTime>2024-03-01T00:00:00Z</StartTime>
+    </EquipmentAssetMapping>
+    <PhysicalAssetClassID>DECK-OVEN-D2</PhysicalAssetClassID>
+    <Extended:Status>in service</Extended:Status>
+  </PhysicalAsset>
+  <PhysicalAsset>
+    <ID>ASSET-OVEN-B</ID>
+    <Description>Deck oven, serial D2-48377</Description>
+    <FixedAssetID>FA-0002</FixedAssetID>
+    <VendorID>D2-48377</VendorID>
+    <PhysicalLocation><Location>KITCHEN</Location><LocationType>Operational Location</LocationType></PhysicalLocation>
+    <EquipmentAssetMapping>
+      <EquipmentID>OVEN-2</EquipmentID>
+      <PhysicalAssetID>ASSET-OVEN-B</PhysicalAssetID>
+      <StartTime>2024-03-01T00:00:00Z</StartTime>
+    </EquipmentAssetMapping>
+    <PhysicalAssetClassID>DECK-OVEN-D2</PhysicalAssetClassID>
+    <Extended:Status>under repair</Extended:Status>
+  </PhysicalAsset>
+  <PhysicalAsset>
+    <ID>ASSET-MIXER-A</ID>
+    <Description>Spiral mixer, serial M30-1907</Description>
+    <FixedAssetID>FA-0003</FixedAssetID>
+    <VendorID>M30-1907</VendorID>
+    <PhysicalLocation><Location>KITCHEN</Location><LocationType>Operational Location</LocationType></PhysicalLocation>
+    <EquipmentAssetMapping>
+      <EquipmentID>MIXER-1</EquipmentID>
+      <PhysicalAssetID>ASSET-MIXER-A</PhysicalAssetID>
+      <StartTime>2025-06-10T00:00:00Z</StartTime>
+    </EquipmentAssetMapping>
+    <PhysicalAssetClassID>SPIRAL-MIXER-M30</PhysicalAssetClassID>
+    <Extended:Status>in service</Extended:Status>
+  </PhysicalAsset>
+  <PhysicalAsset>
+    <ID>ASSET-MIXER-B</ID>
+    <Description>Old spiral mixer kept as a spare, serial M30-0412</Description>
+    <FixedAssetID>FA-0004</FixedAssetID>
+    <VendorID>M30-0412</VendorID>
+    <PhysicalLocation><Location>Back room, under the shelving</Location><LocationType>Description</LocationType></PhysicalLocation>
+    <PhysicalAssetClassID>SPIRAL-MIXER-M30</PhysicalAssetClassID>
+    <Extended:Status>spare</Extended:Status>
+  </PhysicalAsset>
+  <PhysicalAssetClass>
+    <ID>DECK-OVEN-D2</ID>
+    <Description>Two-deck electric pizza oven, model D2</Description>
+    <Manufacturer>Example Oven Company</Manufacturer>
+    <PhysicalAssetClassProperty>
+      <ID>POWER</ID>
+      <PropertyType>ClassType</PropertyType>
+      <Value><ValueString>14</ValueString><DataType>double</DataType><UnitOfMeasure>kW</UnitOfMeasure></Value>
+    </PhysicalAssetClassProperty>
+  </PhysicalAssetClass>
+  <PhysicalAssetClass>
+    <ID>SPIRAL-MIXER-M30</ID>
+    <Description>30 litre spiral mixer, model M30</Description>
+    <Manufacturer>Example Mixer Company</Manufacturer>
+  </PhysicalAssetClass>
+</PhysicalAssetInformation>

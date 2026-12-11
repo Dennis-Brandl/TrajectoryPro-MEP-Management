@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WorkPerformance xmlns="http://www.mesa.org/xml/B2MML">
+  <ID>SHOP-2026-12-04-DONE</ID>
+  <Description>What was made: who made it, on which equipment, from which lots</Description>
+  <PublishedDate>2026-12-04T22:30:00Z</PublishedDate>
+  <StartTime>2026-12-03T15:00:00Z</StartTime>
+  <EndTime>2026-12-04T12:40:00Z</EndTime>
+  <WorkType>Production</WorkType>
+  <WorkScheduleID>SHOP-2026-12-04</WorkScheduleID>
+  <WorkState>Closed</WorkState>
+  <WorkResponse>
+    <ID>DOUGH-PREP-20261203-DONE</ID>
+    <Description>Dough for the next day, completed</Description>
+    <StartTime>2026-12-03T15:00:00Z</StartTime>
+    <EndTime>2026-12-03T15:50:00Z</EndTime>
+    <WorkType>Production</WorkType>
+    <WorkRequestID>DOUGH-PREP-20261203</WorkRequestID>
+    <ResponseState>Closed</ResponseState>
+    <JobResponse>
+      <ID>MIX-DOUGH-20261203-DONE</ID>
+      <Description>40 dough balls mixed, balled and put in the cooler</Description>
+      <StartTime>2026-12-03T15:00:00Z</StartTime>
+      <EndTime>2026-12-03T15:50:00Z</EndTime>
+      <WorkType>Production</WorkType>
+      <JobOrderID>MIX-DOUGH-20261203</JobOrderID>
+      <JobState>Completed</JobState>
+      <PersonnelActual>
+        <ID>MADE-BY</ID>
+        <PersonID>TONY-BELL</PersonID>
+        <Description>Person who mixed the dough</Description>
+        <PersonnelUse>Pizza maker</PersonnelUse>
+      </PersonnelActual>
+      <EquipmentActual>
+        <ID>MIXER</ID>
+        <EquipmentID>MIXER-1</EquipmentID>
+        <Description>Equipment the dough was mixed in</Description>
+      </EquipmentActual>
+      <MaterialActual>
+        <ID>FLOUR</ID>
+        <MaterialLotID>FLOUR-LOT-F2291</MaterialLotID>
+        <MaterialUse>Material Consumed</MaterialUse>
+        <Quantity><QuantityString>6.5</QuantityString><UnitOfMeasure>kg</UnitOfMeasure></Quantity>
+      </MaterialActual>
+      <MaterialActual>
+        <ID>DOUGH</ID>
+        <MaterialLotID>DOUGH-LOT-20261203</MaterialLotID>
+        <Description>The dough balls</Description>
+        <MaterialUse>Material Produced</MaterialUse>
+        <Quantity><QuantityString>40</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+      </MaterialActual>
+    </JobResponse>
+  </WorkResponse>
+  <WorkResponse>
+    <ID>ORDER-1042-DONE</ID>
+    <Description>Customer order 1042, completed</Description>
+    <StartTime>2026-12-04T11:58:00Z</StartTime>
+    <EndTime>2026-12-04T12:16:00Z</EndTime>
+    <WorkType>Production</WorkType>
+    <WorkRequestID>ORDER-1042</WorkRequestID>
+    <ResponseState>Closed</ResponseState>
+    <JobResponse>
+      <ID>ORDER-1042-PIZZA-1-DONE</ID>
+      <Description>Margherita, 12 inch: made, baked and boxed</Description>
+      <StartTime>2026-12-04T11:58:00Z</StartTime>
+      <EndTime>2026-12-04T12:15:00Z</EndTime>
+      <WorkType>Production</WorkType>
+      <JobOrderID>ORDER-1042-PIZZA-1</JobOrderID>
+      <JobState>Completed</JobState>
+      <JobResponseData>
+        <ID>BAKED-AT</ID>
+        <Description>When the pizza came out of the oven</Description>
+        <Value><ValueString>2026-12-04T12:06:00Z</ValueString><DataType>dateTime</DataType></Value>
+      </JobResponseData>
+      <JobResponseData>
+        <ID>BAKE-TEMPERATURE</ID>
+        <Value><ValueString>290</ValueString><DataType>integer</DataType><UnitOfMeasure>°C</UnitOfMeasure></Value>
+      </JobResponseData>
+      <PersonnelActual>
+        <ID>MADE-BY</ID>
+        <PersonID>TONY-BELL</PersonID>
+        <Description>Person who made the pizza</Description>
+        <PersonnelUse>Pizza maker</PersonnelUse>
+      </PersonnelActual>
+      <EquipmentActual>
+        <ID>TABLE</ID>
+        <EquipmentID>PREP-TABLE-1</EquipmentID>
+        <Description>Where the pizza was topped</Description>
+      </EquipmentActual>
+      <EquipmentActual>
+        <ID>BAKED-ON</ID>
+        <EquipmentID>OVEN-1-RACK-2</EquipmentID>
+        <Description>Oven rack the pizza was baked on</Description>
+      </EquipmentActual>
+      <MaterialActual>
+        <ID>DOUGH</ID>
+        <MaterialLotID>DOUGH-LOT-20261203</MaterialLotID>
+        <Description>Dough ball</Description>
+        <MaterialUse>Material Consumed</MaterialUse>
+        <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+      </MaterialActual>
+      <MaterialActual>
+        <ID>SAUCE</ID>
+        <MaterialSubLotID>SAUCE-LOT-S5521-TUB-A</MaterialSubLotID>
+        <Description>Sauce, from tub A</Description>
+        <MaterialUse>Material Consumed</MaterialUse>
+        <Quantity><QuantityString>0.09</QuantityString><UnitOfMeasure>kg</UnitOfMeasure></Quantity>
+      </MaterialActual>
+      <MaterialActual>
+        <ID>CHEESE</ID>
+        <MaterialLotID>MOZZ-LOT-M7710</MaterialLotID>
+        <Description>Mozzarella</Description>
+        <MaterialUse>Material Consumed</MaterialUse>
+        <Quantity><QuantityString>0.12</QuantityString><UnitOfMeasure>kg</UnitOfMeasure></Quantity>
+      </MaterialActual>
+      <MaterialActual>
+        <ID>PIZZA</ID>
+        <MaterialLotID>ORDER-1042-PIZZA-1</MaterialLotID>
+        <Description>The finished pizza</Description>
+        <MaterialUse>Material Produced</MaterialUse>
+        <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+      </MaterialActual>
+    </JobResponse>
+    <JobResponse>
+      <ID>ORDER-1042-PIZZA-2-DONE</ID>
+      <Description>Pepperoni, 12 inch: made, baked and boxed</Description>
+      <StartTime>2026-12-04T11:59:00Z</StartTime>
+      <EndTime>2026-12-04T12:16:00Z</EndTime>
+      <WorkType>Production</WorkType>
+      <JobOrderID>ORDER-1042-PIZZA-2</JobOrderID>
+      <JobState>Completed</JobState>
+      <JobResponseData>
+        <ID>BAKED-AT</ID>
+        <Description>When the pizza came out of the oven</Description>
+        <Value><ValueString>2026-12-04T12:07:00Z</ValueString><DataType>dateTime</DataType></Value>
+      </JobResponseData>
+      <JobResponseData>
+        <ID>BAKE-TEMPERATURE</ID>
+        <Value><ValueString>290</ValueString><DataType>integer</DataType><UnitOfMeasure>°C</UnitOfMeasure></Value>
+      </JobResponseData>
+      <PersonnelActual>
+        <ID>MADE-BY</ID>
+        <PersonID>TONY-BELL</PersonID>
+        <Description>Person who made the pizza</Description>
+        <PersonnelUse>Pizza maker</PersonnelUse>
+      </PersonnelActual>
+      <EquipmentActual>
+        <ID>TABLE</ID>
+        <EquipmentID>PREP-TABLE-1</EquipmentID>
+        <Description>Where the pizza was topped</Description>
+      </EquipmentActual>
+      <EquipmentActual>
+        <ID>BAKED-ON</ID>
+        <EquipmentID>OVEN-1-RACK-3</EquipmentID>
+        <Description>Oven rack the pizza was baked on</Description>
+      </EquipmentActual>
+      <MaterialActual>
+        <ID>DOUGH</ID>
+        <MaterialLotID>DOUGH-LOT-20261203</MaterialLotID>
+        <Description>Dough ball</Description>
+        <MaterialUse>Material Consumed</MaterialUse>
+        <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+      </MaterialActual>
+      <MaterialActual>
+        <ID>SAUCE</ID>
+        <MaterialSubLotID>SAUCE-LOT-S5521-TUB-A</MaterialSubLotID>
+        <Description>Sauce, from tub A</Description>
+        <MaterialUse>Material Consumed</MaterialUse>
+        <Quantity><QuantityString>0.09</QuantityString><UnitOfMeasure>kg</UnitOfMeasure></Quantity>
+      </MaterialActual>
+      <MaterialActual>
+        <ID>CHEESE</ID>
+        <MaterialLotID>MOZZ-LOT-M7710</MaterialLotID>
+        <Description>Mozzarella</Description>
+        <MaterialUse>Material Consumed</MaterialUse>
+        <Quantity><QuantityString>0.12</QuantityString><UnitOfMeasure>kg</UnitOfMeasure></Quantity>
+      </MaterialActual>
+      <MaterialActual>
+        <ID>PEPPERONI</ID>
+        <MaterialLotID>PEPP-LOT-P3304</MaterialLotID>
+        <Description>Pepperoni</Description>
+        <MaterialUse>Material Consumed</MaterialUse>
+        <Quantity><QuantityString>0.06</QuantityString><UnitOfMeasure>kg</UnitOfMeasure></Quantity>
+      </MaterialActual>
+      <MaterialActual>
+        <ID>PIZZA</ID>
+        <MaterialLotID>ORDER-1042-PIZZA-2</MaterialLotID>
+        <Description>The finished pizza</Description>
+        <MaterialUse>Material Produced</MaterialUse>
+        <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+      </MaterialActual>
+    </JobResponse>
+  </WorkResponse>
+  <WorkResponse>
+    <ID>ORDER-1043-DONE</ID>
+    <Description>Customer order 1043, completed</Description>
+    <StartTime>2026-12-04T12:23:00Z</StartTime>
+    <EndTime>2026-12-04T12:40:00Z</EndTime>
+    <WorkType>Production</WorkType>
+    <WorkRequestID>ORDER-1043</WorkRequestID>
+    <ResponseState>Closed</ResponseState>
+    <JobResponse>
+      <ID>ORDER-1043-PIZZA-1-DONE</ID>
+      <Description>Pepperoni, 12 inch: made, baked and boxed</Description>
+      <StartTime>2026-12-04T12:23:00Z</StartTime>
+      <EndTime>2026-12-04T12:40:00Z</EndTime>
+      <WorkType>Production</WorkType>
+      <JobOrderID>ORDER-1043-PIZZA-1</JobOrderID>
+      <JobState>Completed</JobState>
+      <JobResponseData>
+        <ID>BAKED-AT</ID>
+        <Description>When the pizza came out of the oven</Description>
+        <Value><ValueString>2026-12-04T12:31:00Z</ValueString><DataType>dateTime</DataType></Value>
+      </JobResponseData>
+      <JobResponseData>
+        <ID>BAKE-TEMPERATURE</ID>
+        <Value><ValueString>290</ValueString><DataType>integer</DataType><UnitOfMeasure>°C</UnitOfMeasure></Value>
+      </JobResponseData>
+      <PersonnelActual>
+        <ID>MADE-BY</ID>
+        <PersonID>PRIYA-NAIR</PersonID>
+        <Description>Person who made the pizza</Description>
+        <PersonnelUse>Pizza maker</PersonnelUse>
+      </PersonnelActual>
+      <EquipmentActual>
+        <ID>TABLE</ID>
+        <EquipmentID>PREP-TABLE-1</EquipmentID>
+        <Description>Where the pizza was topped</Description>
+      </EquipmentActual>
+      <EquipmentActual>
+        <ID>BAKED-ON</ID>
+        <EquipmentID>OVEN-1-RACK-1</EquipmentID>
+        <Description>Oven rack the pizza was baked on</Description>
+      </EquipmentActual>
+      <MaterialActual>
+        <ID>DOUGH</ID>
+        <MaterialLotID>DOUGH-LOT-20261203</MaterialLotID>
+        <Description>Dough ball</Description>
+        <MaterialUse>Material Consumed</MaterialUse>
+        <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+      </MaterialActual>
+      <MaterialActual>
+        <ID>SAUCE</ID>
+        <MaterialSubLotID>SAUCE-LOT-S5521-TUB-B</MaterialSubLotID>
+        <Description>Sauce, from tub B</Description>
+        <MaterialUse>Material Consumed</MaterialUse>
+        <Quantity><QuantityString>0.09</QuantityString><UnitOfMeasure>kg</UnitOfMeasure></Quantity>
+      </MaterialActual>
+      <MaterialActual>
+        <ID>CHEESE</ID>
+        <MaterialLotID>MOZZ-LOT-M7710</MaterialLotID>
+        <Description>Mozzarella</Description>
+        <MaterialUse>Material Consumed</MaterialUse>
+        <Quantity><QuantityString>0.12</QuantityString><UnitOfMeasure>kg</UnitOfMeasure></Quantity>
+      </MaterialActual>
+      <MaterialActual>
+        <ID>PEPPERONI</ID>
+        <MaterialLotID>PEPP-LOT-P3304</MaterialLotID>
+        <Description>Pepperoni</Description>
+        <MaterialUse>Material Consumed</MaterialUse>
+        <Quantity><QuantityString>0.06</QuantityString><UnitOfMeasure>kg</UnitOfMeasure></Quantity>
+      </MaterialActual>
+      <MaterialActual>
+        <ID>PIZZA</ID>
+        <MaterialLotID>ORDER-1043-PIZZA-1</MaterialLotID>
+        <Description>The finished pizza</Description>
+        <MaterialUse>Material Produced</MaterialUse>
+        <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+      </MaterialActual>
+    </JobResponse>
+  </WorkResponse>
+</WorkPerformance>

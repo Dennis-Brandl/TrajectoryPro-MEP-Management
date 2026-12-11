@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MaterialInformation xmlns="http://www.mesa.org/xml/B2MML">
+  <ID>PIZZA-SHOP-MATERIAL</ID>
+  <Description>Ingredients, their lots, and the pizzas made from them</Description>
+  <MaterialClass>
+    <ID>FLOUR</ID>
+    <Description>Flour</Description>
+  </MaterialClass>
+  <MaterialClass>
+    <ID>DOUGH</ID>
+    <Description>Pizza dough</Description>
+  </MaterialClass>
+  <MaterialClass>
+    <ID>SAUCE</ID>
+    <Description>Pizza sauce</Description>
+  </MaterialClass>
+  <MaterialClass>
+    <ID>CHEESE</ID>
+    <Description>Cheese</Description>
+  </MaterialClass>
+  <MaterialClass>
+    <ID>TOPPING</ID>
+    <Description>Toppings</Description>
+  </MaterialClass>
+  <MaterialClass>
+    <ID>PACKAGING</ID>
+    <Description>Boxes and bags</Description>
+  </MaterialClass>
+  <MaterialClass>
+    <ID>FINISHED-PIZZA</ID>
+    <Description>A baked pizza ready for the customer</Description>
+  </MaterialClass>
+  <MaterialDefinition>
+    <ID>FLOUR-TYPE-00</ID>
+    <Description>Type 00 pizza flour</Description>
+    <MaterialClassID>FLOUR</MaterialClassID>
+  </MaterialDefinition>
+  <MaterialDefinition>
+    <ID>DOUGH-BALL-12IN</ID>
+    <Description>Dough ball for a 12 inch pizza, made in house</Description>
+    <MaterialDefinitionProperty>
+      <ID>WEIGHT</ID>
+      <PropertyType>ClassType</PropertyType>
+      <Value><ValueString>280</ValueString><DataType>integer</DataType><UnitOfMeasure>g</UnitOfMeasure></Value>
+    </MaterialDefinitionProperty>
+    <MaterialClassID>DOUGH</MaterialClassID>
+    <AssemblyDefinition><ID>FLOUR-TYPE-00</ID></AssemblyDefinition>
+    <AssemblyType>Physical</AssemblyType>
+    <AssemblyRelationship>Permanent</AssemblyRelationship>
+  </MaterialDefinition>
+  <MaterialDefinition>
+    <ID>PIZZA-SAUCE-CLASSIC</ID>
+    <Description>Classic tomato pizza sauce, bought in</Description>
+    <MaterialClassID>SAUCE</MaterialClassID>
+    <TestSpecificationID>SAUCE-RECEIVING-CHECK</TestSpecificationID>
+  </MaterialDefinition>
+  <MaterialDefinition>
+    <ID>MOZZARELLA-SHREDDED</ID>
+    <Description>Shredded low-moisture mozzarella</Description>
+    <MaterialClassID>CHEESE</MaterialClassID>
+  </MaterialDefinition>
+  <MaterialDefinition>
+    <ID>PEPPERONI-SLICED</ID>
+    <Description>Sliced pepperoni</Description>
+    <MaterialClassID>TOPPING</MaterialClassID>
+  </MaterialDefinition>
+  <MaterialDefinition>
+    <ID>MUSHROOMS-SLICED</ID>
+    <Description>Sliced fresh mushrooms</Description>
+    <MaterialClassID>TOPPING</MaterialClassID>
+  </MaterialDefinition>
+  <MaterialDefinition>
+    <ID>PIZZA-BOX-12IN</ID>
+    <Description>12 inch pizza box</Description>
+    <MaterialClassID>PACKAGING</MaterialClassID>
+  </MaterialDefinition>
+  <MaterialDefinition>
+    <ID>PIZZA-MARGHERITA-12IN</ID>
+    <Description>12 inch Margherita</Description>
+    <MaterialClassID>FINISHED-PIZZA</MaterialClassID>
+    <AssemblyDefinition><ID>DOUGH-BALL-12IN</ID></AssemblyDefinition>
+    <AssemblyDefinition><ID>PIZZA-SAUCE-CLASSIC</ID></AssemblyDefinition>
+    <AssemblyDefinition><ID>MOZZARELLA-SHREDDED</ID></AssemblyDefinition>
+    <AssemblyType>Physical</AssemblyType>
+    <AssemblyRelationship>Permanent</AssemblyRelationship>
+  </MaterialDefinition>
+  <MaterialDefinition>
+    <ID>PIZZA-PEPPERONI-12IN</ID>
+    <Description>12 inch pepperoni</Description>
+    <MaterialClassID>FINISHED-PIZZA</MaterialClassID>
+    <AssemblyDefinition><ID>DOUGH-BALL-12IN</ID></AssemblyDefinition>
+    <AssemblyDefinition><ID>PIZZA-SAUCE-CLASSIC</ID></AssemblyDefinition>
+    <AssemblyDefinition><ID>MOZZARELLA-SHREDDED</ID></AssemblyDefinition>
+    <AssemblyDefinition><ID>PEPPERONI-SLICED</ID></AssemblyDefinition>
+    <AssemblyType>Physical</AssemblyType>
+    <AssemblyRelationship>Permanent</AssemblyRelationship>
+  </MaterialDefinition>
+  <MaterialLot>
+    <ID>FLOUR-LOT-F2291</ID>
+    <Description>Two 25 kg sacks received 24 November</Description>
+    <MaterialDefinitionID>FLOUR-TYPE-00</MaterialDefinitionID>
+    <Status>available</Status>
+    <Disposition>UnRestricted</Disposition>
+    <StorageLocation><Location>DRY-STORAGE</Location><LocationType>Operational Location</LocationType></StorageLocation>
+    <Quantity><QuantityString>38</QuantityString><UnitOfMeasure>kg</UnitOfMeasure></Quantity>
+  </MaterialLot>
+  <MaterialLot>
+    <ID>SAUCE-LOT-S5521</ID>
+    <Description>Case of six cans received 30 November</Description>
+    <MaterialDefinitionID>PIZZA-SAUCE-CLASSIC</MaterialDefinitionID>
+    <Status>available</Status>
+    <Disposition>UnRestricted</Disposition>
+    <MaterialLotProperty>
+      <ID>SUPPLIER-LOT</ID>
+      <Value><ValueString>TS-2611-0419</ValueString><DataType>string</DataType></Value>
+    </MaterialLotProperty>
+    <MaterialLotProperty>
+      <ID>BEST-BEFORE</ID>
+      <Value><ValueString>2027-11-01</ValueString><DataType>date</DataType></Value>
+    </MaterialLotProperty>
+    <MaterialSubLot>
+      <ID>SAUCE-LOT-S5521-TUB-A</ID>
+      <Description>Tub opened 3 December, on the prep table</Description>
+      <Status>available</Status>
+      <StorageLocation><Location>PREP-TABLE-1</Location><LocationType>Equipment</LocationType></StorageLocation>
+      <Quantity><QuantityString>1.4</QuantityString><UnitOfMeasure>kg</UnitOfMeasure></Quantity>
+    </MaterialSubLot>
+    <MaterialSubLot>
+      <ID>SAUCE-LOT-S5521-TUB-B</ID>
+      <Description>Tub opened 4 December, on the prep table</Description>
+      <Status>available</Status>
+      <StorageLocation><Location>PREP-TABLE-1</Location><LocationType>Equipment</LocationType></StorageLocation>
+      <Quantity><QuantityString>2.9</QuantityString><UnitOfMeasure>kg</UnitOfMeasure></Quantity>
+    </MaterialSubLot>
+    <StorageLocation><Location>COOLER-1</Location><LocationType>Equipment</LocationType></StorageLocation>
+    <Quantity><QuantityString>18</QuantityString><UnitOfMeasure>kg</UnitOfMeasure></Quantity>
+  </MaterialLot>
+  <MaterialLot>
+    <ID>SAUCE-LOT-S5498</ID>
+    <Description>Last can of the previous case, past its date</Description>
+    <MaterialDefinitionID>PIZZA-SAUCE-CLASSIC</MaterialDefinitionID>
+    <Status>expired</Status>
+    <Disposition>Restricted</Disposition>
+    <StorageLocation><Location>DRY-STORAGE</Location><LocationType>Operational Location</LocationType></StorageLocation>
+    <Quantity><QuantityString>3</QuantityString><UnitOfMeasure>kg</UnitOfMeasure></Quantity>
+  </MaterialLot>
+  <MaterialLot>
+    <ID>DOUGH-LOT-20261203</ID>
+    <Description>Dough balls mixed on 3 December for the next day</Description>
+    <MaterialDefinitionID>DOUGH-BALL-12IN</MaterialDefinitionID>
+    <Status>available</Status>
+    <Disposition>UnRestricted</Disposition>
+    <StorageLocation><Location>COOLER-1</Location><LocationType>Equipment</LocationType></StorageLocation>
+    <Quantity><QuantityString>37</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+    <AssemblyLot><ID>FLOUR-LOT-F2291</ID></AssemblyLot>
+    <AssemblyType>Physical</AssemblyType>
+    <AssemblyRelationship>Permanent</AssemblyRelationship>
+  </MaterialLot>
+  <MaterialLot>
+    <ID>MOZZ-LOT-M7710</ID>
+    <MaterialDefinitionID>MOZZARELLA-SHREDDED</MaterialDefinitionID>
+    <Status>available</Status>
+    <Disposition>UnRestricted</Disposition>
+    <StorageLocation><Location>COOLER-1</Location><LocationType>Equipment</LocationType></StorageLocation>
+    <Quantity><QuantityString>9.6</QuantityString><UnitOfMeasure>kg</UnitOfMeasure></Quantity>
+  </MaterialLot>
+  <MaterialLot>
+    <ID>PEPP-LOT-P3304</ID>
+    <MaterialDefinitionID>PEPPERONI-SLICED</MaterialDefinitionID>
+    <Status>available</Status>
+    <Disposition>UnRestricted</Disposition>
+    <StorageLocation><Location>COOLER-1</Location><LocationType>Equipment</LocationType></StorageLocation>
+    <Quantity><QuantityString>3.9</QuantityString><UnitOfMeasure>kg</UnitOfMeasure></Quantity>
+  </MaterialLot>
+  <MaterialLot>
+    <ID>MUSH-LOT-U1182</ID>
+    <Description>Arrived warm on 4 December, held for return to the supplier</Description>
+    <MaterialDefinitionID>MUSHROOMS-SLICED</MaterialDefinitionID>
+    <Status>quarantined</Status>
+    <Disposition>Restricted</Disposition>
+    <StorageLocation><Location>COOLER-1</Location><LocationType>Equipment</LocationType></StorageLocation>
+    <Quantity><QuantityString>2</QuantityString><UnitOfMeasure>kg</UnitOfMeasure></Quantity>
+  </MaterialLot>
+  <MaterialLot>
+    <ID>ORDER-1042-PIZZA-1</ID>
+    <Description>Pizza 1 of order ORDER-1042</Description>
+    <MaterialDefinitionID>PIZZA-MARGHERITA-12IN</MaterialDefinitionID>
+    <Disposition>Closed</Disposition>
+    <MaterialLotProperty>
+      <ID>ORDER</ID>
+      <Description>Customer order this pizza was made for</Description>
+      <Value><ValueString>ORDER-1042</ValueString><DataType>string</DataType></Value>
+    </MaterialLotProperty>
+    <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+    <AssemblyLot><ID>DOUGH-LOT-20261203</ID></AssemblyLot>
+    <AssemblyLot><ID>MOZZ-LOT-M7710</ID></AssemblyLot>
+    <AssemblySubLot><ID>SAUCE-LOT-S5521-TUB-A</ID></AssemblySubLot>
+    <AssemblyType>Physical</AssemblyType>
+    <AssemblyRelationship>Permanent</AssemblyRelationship>
+  </MaterialLot>
+  <MaterialLot>
+    <ID>ORDER-1042-PIZZA-2</ID>
+    <Description>Pizza 2 of order ORDER-1042</Description>
+    <MaterialDefinitionID>PIZZA-PEPPERONI-12IN</MaterialDefinitionID>
+    <Disposition>Closed</Disposition>
+    <MaterialLotProperty>
+      <ID>ORDER</ID>
+      <Description>Customer order this pizza was made for</Description>
+      <Value><ValueString>ORDER-1042</ValueString><DataType>string</DataType></Value>
+    </MaterialLotProperty>
+    <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+    <AssemblyLot><ID>DOUGH-LOT-20261203</ID></AssemblyLot>
+    <AssemblyLot><ID>MOZZ-LOT-M7710</ID></AssemblyLot>
+    <AssemblyLot><ID>PEPP-LOT-P3304</ID></AssemblyLot>
+    <AssemblySubLot><ID>SAUCE-LOT-S5521-TUB-A</ID></AssemblySubLot>
+    <AssemblyType>Physical</AssemblyType>
+    <AssemblyRelationship>Permanent</AssemblyRelationship>
+  </MaterialLot>
+  <MaterialLot>
+    <ID>ORDER-1043-PIZZA-1</ID>
+    <Description>Pizza 1 of order ORDER-1043</Description>
+    <MaterialDefinitionID>PIZZA-PEPPERONI-12IN</MaterialDefinitionID>
+    <Disposition>Closed</Disposition>
+    <MaterialLotProperty>
+      <ID>ORDER</ID>
+      <Description>Customer order this pizza was made for</Description>
+      <Value><ValueString>ORDER-1043</ValueString><DataType>string</DataType></Value>
+    </MaterialLotProperty>
+    <Quantity><QuantityString>1</QuantityString><UnitOfMeasure>each</UnitOfMeasure></Quantity>
+    <AssemblyLot><ID>DOUGH-LOT-20261203</ID></AssemblyLot>
+    <AssemblyLot><ID>MOZZ-LOT-M7710</ID></AssemblyLot>
+    <AssemblyLot><ID>PEPP-LOT-P3304</ID></AssemblyLot>
+    <AssemblySubLot><ID>SAUCE-LOT-S5521-TUB-B</ID></AssemblySubLot>
+    <AssemblyType>Physical</AssemblyType>
+    <AssemblyRelationship>Permanent</AssemblyRelationship>
+  </MaterialLot>
+</MaterialInformation>

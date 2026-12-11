@@ -1,0 +1,467 @@
+[
+ {
+  "material-lots": [
+   {
+    "id": "LOT-CRUST-THIN-001",
+    "description": "Thin crust dough balls",
+    "material_definition": "CRUST-THIN",
+    "status": "available",
+    "disposition": "unrestricted",
+    "quantity": 40,
+    "quantity_unit_of_measure": "each",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-CRUST-NEWYORK-001",
+    "description": "New York crust dough balls",
+    "material_definition": "CRUST-NEWYORK",
+    "status": "available",
+    "disposition": "unrestricted",
+    "quantity": 30,
+    "quantity_unit_of_measure": "each",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-CRUST-DETROIT-001",
+    "description": "Detroit crust dough, panned",
+    "material_definition": "CRUST-DETROIT",
+    "status": "available",
+    "disposition": "unrestricted",
+    "quantity": 20,
+    "quantity_unit_of_measure": "each",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-CRUST-CHICAGO-001",
+    "description": "Chicago deep dish dough",
+    "material_definition": "CRUST-CHICAGO",
+    "status": "quarantined",
+    "disposition": "restricted",
+    "quantity": 20,
+    "quantity_unit_of_measure": "each",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-PEPPERONI-001",
+    "description": "Sliced pepperoni",
+    "material_definition": "TOPPING-PEPPERONI",
+    "status": "available",
+    "disposition": "unrestricted",
+    "quantity": 6,
+    "quantity_unit_of_measure": "kg",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-PEPPERONI-002",
+    "description": "Sliced pepperoni, older delivery",
+    "material_definition": "TOPPING-PEPPERONI",
+    "status": "expired",
+    "disposition": "restricted",
+    "quantity": 1.5,
+    "quantity_unit_of_measure": "kg",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-EXTRACHEESE-001",
+    "description": "Shredded mozzarella",
+    "material_definition": "TOPPING-EXTRACHEESE",
+    "status": "available",
+    "disposition": "unrestricted",
+    "quantity": 10,
+    "quantity_unit_of_measure": "kg",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-MUSHROOMS-001",
+    "description": "Sliced mushrooms",
+    "material_definition": "TOPPING-MUSHROOMS",
+    "status": "available",
+    "disposition": "unrestricted",
+    "quantity": 4,
+    "quantity_unit_of_measure": "kg",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-ONIONS-001",
+    "description": "Diced onions",
+    "material_definition": "TOPPING-ONIONS",
+    "status": "available",
+    "disposition": "unrestricted",
+    "quantity": 3,
+    "quantity_unit_of_measure": "kg",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-SAUSAGE-001",
+    "description": "Italian sausage",
+    "material_definition": "TOPPING-SAUSAGE",
+    "status": "on hold",
+    "disposition": "restricted",
+    "quantity": 5,
+    "quantity_unit_of_measure": "kg",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-BOX-001",
+    "description": "Pizza boxes",
+    "material_definition": "PIZZA-BOX",
+    "status": "available",
+    "disposition": "unrestricted",
+    "quantity": 200,
+    "quantity_unit_of_measure": "each",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-LABEL-001",
+    "description": "Box labels, one roll",
+    "material_definition": "BOX-LABEL",
+    "status": "available",
+    "disposition": "unrestricted",
+    "quantity": 500,
+    "quantity_unit_of_measure": "each",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   }
+  ]
+ },
+ {
+  "material-sublots": [
+   {
+    "id": "LOT-CRUST-THIN-001-A",
+    "description": "Thin crust dough balls, in use at the kitchen stations",
+    "material_lot": "LOT-CRUST-THIN-001",
+    "status": "available",
+    "quantity": 10.0,
+    "quantity_unit_of_measure": "each",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-CRUST-THIN-001-B",
+    "description": "Thin crust dough balls, in storage",
+    "material_lot": "LOT-CRUST-THIN-001",
+    "status": "available",
+    "quantity": 30.0,
+    "quantity_unit_of_measure": "each",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-CRUST-NEWYORK-001-A",
+    "description": "New York crust dough balls, in use at the kitchen stations",
+    "material_lot": "LOT-CRUST-NEWYORK-001",
+    "status": "available",
+    "quantity": 7.5,
+    "quantity_unit_of_measure": "each",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-CRUST-NEWYORK-001-B",
+    "description": "New York crust dough balls, in storage",
+    "material_lot": "LOT-CRUST-NEWYORK-001",
+    "status": "available",
+    "quantity": 22.5,
+    "quantity_unit_of_measure": "each",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-CRUST-DETROIT-001-A",
+    "description": "Detroit crust dough, panned, in use at the kitchen stations",
+    "material_lot": "LOT-CRUST-DETROIT-001",
+    "status": "available",
+    "quantity": 5.0,
+    "quantity_unit_of_measure": "each",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-CRUST-DETROIT-001-B",
+    "description": "Detroit crust dough, panned, in storage",
+    "material_lot": "LOT-CRUST-DETROIT-001",
+    "status": "available",
+    "quantity": 15.0,
+    "quantity_unit_of_measure": "each",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-CRUST-CHICAGO-001-A",
+    "description": "Chicago deep dish dough, in use at the kitchen stations",
+    "material_lot": "LOT-CRUST-CHICAGO-001",
+    "status": "quarantined",
+    "quantity": 5.0,
+    "quantity_unit_of_measure": "each",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-CRUST-CHICAGO-001-B",
+    "description": "Chicago deep dish dough, in storage",
+    "material_lot": "LOT-CRUST-CHICAGO-001",
+    "status": "quarantined",
+    "quantity": 15.0,
+    "quantity_unit_of_measure": "each",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-PEPPERONI-001-A",
+    "description": "Sliced pepperoni, in use at the kitchen stations",
+    "material_lot": "LOT-PEPPERONI-001",
+    "status": "available",
+    "quantity": 1.5,
+    "quantity_unit_of_measure": "kg",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-PEPPERONI-001-B",
+    "description": "Sliced pepperoni, in storage",
+    "material_lot": "LOT-PEPPERONI-001",
+    "status": "available",
+    "quantity": 4.5,
+    "quantity_unit_of_measure": "kg",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-PEPPERONI-002-A",
+    "description": "Sliced pepperoni, older delivery, in use at the kitchen stations",
+    "material_lot": "LOT-PEPPERONI-002",
+    "status": "expired",
+    "quantity": 0.375,
+    "quantity_unit_of_measure": "kg",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-PEPPERONI-002-B",
+    "description": "Sliced pepperoni, older delivery, in storage",
+    "material_lot": "LOT-PEPPERONI-002",
+    "status": "expired",
+    "quantity": 1.125,
+    "quantity_unit_of_measure": "kg",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-EXTRACHEESE-001-A",
+    "description": "Shredded mozzarella, in use at the kitchen stations",
+    "material_lot": "LOT-EXTRACHEESE-001",
+    "status": "available",
+    "quantity": 2.5,
+    "quantity_unit_of_measure": "kg",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-EXTRACHEESE-001-B",
+    "description": "Shredded mozzarella, in storage",
+    "material_lot": "LOT-EXTRACHEESE-001",
+    "status": "available",
+    "quantity": 7.5,
+    "quantity_unit_of_measure": "kg",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-MUSHROOMS-001-A",
+    "description": "Sliced mushrooms, in use at the kitchen stations",
+    "material_lot": "LOT-MUSHROOMS-001",
+    "status": "available",
+    "quantity": 1.0,
+    "quantity_unit_of_measure": "kg",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-MUSHROOMS-001-B",
+    "description": "Sliced mushrooms, in storage",
+    "material_lot": "LOT-MUSHROOMS-001",
+    "status": "available",
+    "quantity": 3.0,
+    "quantity_unit_of_measure": "kg",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-ONIONS-001-A",
+    "description": "Diced onions, in use at the kitchen stations",
+    "material_lot": "LOT-ONIONS-001",
+    "status": "available",
+    "quantity": 0.75,
+    "quantity_unit_of_measure": "kg",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-ONIONS-001-B",
+    "description": "Diced onions, in storage",
+    "material_lot": "LOT-ONIONS-001",
+    "status": "available",
+    "quantity": 2.25,
+    "quantity_unit_of_measure": "kg",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-SAUSAGE-001-A",
+    "description": "Italian sausage, in use at the kitchen stations",
+    "material_lot": "LOT-SAUSAGE-001",
+    "status": "on hold",
+    "quantity": 1.25,
+    "quantity_unit_of_measure": "kg",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-SAUSAGE-001-B",
+    "description": "Italian sausage, in storage",
+    "material_lot": "LOT-SAUSAGE-001",
+    "status": "on hold",
+    "quantity": 3.75,
+    "quantity_unit_of_measure": "kg",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-BOX-001-A",
+    "description": "Pizza boxes, in use at the kitchen stations",
+    "material_lot": "LOT-BOX-001",
+    "status": "available",
+    "quantity": 50.0,
+    "quantity_unit_of_measure": "each",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-BOX-001-B",
+    "description": "Pizza boxes, in storage",
+    "material_lot": "LOT-BOX-001",
+    "status": "available",
+    "quantity": 150.0,
+    "quantity_unit_of_measure": "each",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-LABEL-001-A",
+    "description": "Box labels, one roll, in use at the kitchen stations",
+    "material_lot": "LOT-LABEL-001",
+    "status": "available",
+    "quantity": 125.0,
+    "quantity_unit_of_measure": "each",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   },
+   {
+    "id": "LOT-LABEL-001-B",
+    "description": "Box labels, one roll, in storage",
+    "material_lot": "LOT-LABEL-001",
+    "status": "available",
+    "quantity": 375.0,
+    "quantity_unit_of_measure": "each",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location"
+   }
+  ]
+ },
+ {
+  "material-lots": [
+   {
+    "id": "PIZZA-LOT-001",
+    "description": "Small thin crust with pepperoni",
+    "material_definition": "PIZZA-SMALL",
+    "status": "available",
+    "disposition": "unrestricted",
+    "quantity": 1,
+    "quantity_unit_of_measure": "each",
+    "assembly_type": "physical",
+    "assembly_relationship": "permanent",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location",
+    "assembled_from_lots": [],
+    "assembled_from_sublots": [
+     "LOT-CRUST-THIN-001-A",
+     "LOT-PEPPERONI-001-A",
+     "LOT-BOX-001-A",
+     "LOT-LABEL-001-A"
+    ]
+   },
+   {
+    "id": "PIZZA-LOT-002",
+    "description": "Large New York with extra cheese and mushrooms",
+    "material_definition": "PIZZA-LARGE",
+    "status": "available",
+    "disposition": "unrestricted",
+    "quantity": 1,
+    "quantity_unit_of_measure": "each",
+    "assembly_type": "physical",
+    "assembly_relationship": "permanent",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location",
+    "assembled_from_lots": [],
+    "assembled_from_sublots": [
+     "LOT-CRUST-NEWYORK-001-A",
+     "LOT-EXTRACHEESE-001-A",
+     "LOT-MUSHROOMS-001-A",
+     "LOT-BOX-001-A",
+     "LOT-LABEL-001-A"
+    ]
+   },
+   {
+    "id": "PIZZA-LOT-003",
+    "description": "Medium Detroit with onions and extra cheese",
+    "material_definition": "PIZZA-MEDIUM",
+    "status": "available",
+    "disposition": "unrestricted",
+    "quantity": 1,
+    "quantity_unit_of_measure": "each",
+    "assembly_type": "physical",
+    "assembly_relationship": "permanent",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location",
+    "assembled_from_lots": [
+     "LOT-ONIONS-001"
+    ],
+    "assembled_from_sublots": [
+     "LOT-CRUST-DETROIT-001-A",
+     "LOT-EXTRACHEESE-001-B",
+     "LOT-BOX-001-B"
+    ]
+   },
+   {
+    "id": "PIZZA-LOT-004",
+    "description": "Large thin crust, plain, not boxed yet",
+    "material_definition": "PIZZA-LARGE",
+    "status": "available",
+    "disposition": "unrestricted",
+    "quantity": 1,
+    "quantity_unit_of_measure": "each",
+    "assembly_type": "physical",
+    "assembly_relationship": "permanent",
+    "storage_location": "FIRST-SHOP-KITCHEN",
+    "storage_location_type": "operational location",
+    "assembled_from_lots": [
+     "LOT-EXTRACHEESE-001"
+    ],
+    "assembled_from_sublots": [
+     "LOT-CRUST-THIN-001-B"
+    ]
+   }
+  ]
+ }
+]

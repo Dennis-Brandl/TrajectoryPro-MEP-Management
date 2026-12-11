@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<OperationalLocationInformation xmlns="http://www.mesa.org/xml/B2MML">
+  <ID>PIZZA-SHOP-LOCATIONS</ID>
+  <Description>Where things are in the pizza shop</Description>
+  <OperationalLocationClass>
+    <ID>STORE</ID>
+    <Description>A shop that makes and sells pizza</Description>
+  </OperationalLocationClass>
+  <OperationalLocationClass>
+    <ID>ZONE</ID>
+    <Description>An area inside a store</Description>
+    <OperationalLocationClassProperty>
+      <ID>FOOD-SAFE</ID>
+      <Description>Food may be handled or stored here</Description>
+      <Value><ValueString>true</ValueString><DataType>boolean</DataType></Value>
+      <PropertyType>DefaultType</PropertyType>
+    </OperationalLocationClassProperty>
+  </OperationalLocationClass>
+  <OperationalLocation>
+    <ID>PIZZA-SHOP</ID>
+    <Description>Main Street pizza shop</Description>
+    <OperationalClassID>STORE</OperationalClassID>
+    <OperationalLocationChild>
+      <ID>KITCHEN</ID>
+      <Description>Prep line and ovens</Description>
+      <OperationalClassID>ZONE</OperationalClassID>
+    </OperationalLocationChild>
+    <OperationalLocationChild>
+      <ID>WALK-IN-COOLER</ID>
+      <Description>Refrigerated storage</Description>
+      <OperationalClassID>ZONE</OperationalClassID>
+    </OperationalLocationChild>
+    <OperationalLocationChild>
+      <ID>DRY-STORAGE</ID>
+      <Description>Flour, boxes and canned goods</Description>
+      <OperationalClassID>ZONE</OperationalClassID>
+    </OperationalLocationChild>
+    <OperationalLocationChild>
+      <ID>FRONT-COUNTER</ID>
+      <Description>Order pickup</Description>
+      <OperationalClassID>ZONE</OperationalClassID>
+      <OperationalLocationProperty>
+        <ID>FOOD-SAFE</ID>
+        <Value><ValueString>false</ValueString><DataType>boolean</DataType></Value>
+        <OperationalClassPropertyID>FOOD-SAFE</OperationalClassPropertyID>
+      </OperationalLocationProperty>
+    </OperationalLocationChild>
+  </OperationalLocation>
+</OperationalLocationInformation>
